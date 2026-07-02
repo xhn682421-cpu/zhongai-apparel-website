@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Seamless Factory Website
 
-## Getting Started
+这是一个为中国义乌无缝服装工厂搭建的 B2B 外贸独立站项目。
 
-First, run the development server:
+网站目标是帮助海外采购商、品牌方、批发商和 OEM/ODM 客户了解工厂的产品、生产能力、定制服务，并提交询盘。
+
+---
+
+## 项目目标
+
+这个网站主要用于：
+
+- 展示工厂主营产品
+- 建立海外客户信任
+- 展示 OEM/ODM 定制能力
+- 展示工厂生产能力
+- 提升 Google SEO 收录
+- 获取海外客户询盘
+
+---
+
+## 主营产品
+
+- Seamless Underwear 无缝内裤
+- Seamless Women's Underwear 女士无缝内裤
+- Seamless Activewear 无缝运动服
+- Yoga Wear 瑜伽服
+- Sports Bra 运动文胸
+- Seamless Knit Tops 无缝针织上衣
+- OEM/ODM Seamless Apparel 无缝服装定制
+
+---
+
+## 目标客户
+
+- Apparel Buyers 服装采购商
+- Sourcing Managers 采购经理
+- Private Label Brands 私人标签品牌
+- Activewear Brands 运动服品牌
+- Yoga Wear Brands 瑜伽服品牌
+- Sportswear Brands 运动服品牌
+- Wholesalers 批发商
+- Importers 进口商
+- Product Developers 产品开发人员
+- Merchandisers 跟单/买手
+
+---
+
+## 技术栈
+
+本项目使用：
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- App Router
+- ESLint
+- npm
+
+---
+
+## 本地开发方式
+
+安装依赖：
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+npm install
