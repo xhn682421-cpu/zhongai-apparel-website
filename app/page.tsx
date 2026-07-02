@@ -1,3 +1,4 @@
+import { ContactCTA } from "@/components/sections/ContactCTA";
 import { FactoryCapability } from "@/components/sections/FactoryCapability";
 import { FAQ } from "@/components/sections/FAQ";
 import { Hero } from "@/components/sections/Hero";
@@ -16,6 +17,7 @@ export default function Home() {
       <OemProcess />
       <QualityControl />
       <FAQ />
+      <ContactCTA />
     </>
   );
 }

@@ -37,7 +37,11 @@ const productCategories = [
 
 export function ProductCategories() {
   return (
-    <section className="bg-white py-18 sm:py-24" aria-labelledby="products-title">
+    <section
+      id="product-categories"
+      className="scroll-mt-6 bg-white py-18 sm:py-24"
+      aria-labelledby="products-title"
+    >
       <div className="site-container">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold uppercase text-slate-600">
