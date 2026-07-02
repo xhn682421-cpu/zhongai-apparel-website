@@ -2,6 +2,7 @@ import { FactoryCapability } from "@/components/sections/FactoryCapability";
 import { Hero } from "@/components/sections/Hero";
 import { OemProcess } from "@/components/sections/OemProcess";
 import { ProductCategories } from "@/components/sections/ProductCategories";
+import { QualityControl } from "@/components/sections/QualityControl";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 
 export default function Home() {
@@ -12,6 +13,7 @@ export default function Home() {
       <WhyChooseUs />
       <FactoryCapability />
       <OemProcess />
+      <QualityControl />
     </>
   );
 }
