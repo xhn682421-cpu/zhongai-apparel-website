@@ -1,11 +1,13 @@
 import { Hero } from "@/components/sections/Hero";
 import { ProductCategories } from "@/components/sections/ProductCategories";
+import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 
 export default function Home() {
   return (
     <>
       <Hero />
       <ProductCategories />
+      <WhyChooseUs />
     </>
   );
 }
