@@ -69,7 +69,7 @@ export function Footer() {
           <h2 className="text-sm font-semibold text-white">Connect</h2>
           <ul className="mt-4 space-y-3 text-sm">
             {socialLinks.map((item) => (
-              <li key={item.label}>
+              <li key={item.id}>
                 <a
                   href={item.href}
                   className="transition-colors hover:text-white"

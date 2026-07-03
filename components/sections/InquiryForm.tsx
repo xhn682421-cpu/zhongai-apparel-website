@@ -16,8 +16,14 @@ export function InquiryForm() {
   return (
     <form onSubmit={handleSubmit} className="grid gap-5 sm:grid-cols-2">
       <label className="text-sm font-semibold text-slate-800">
-        Name
-        <input className={inputClass} name="name" autoComplete="name" required />
+        Name <span aria-hidden="true">*</span>
+        <input
+          className={inputClass}
+          name="name"
+          autoComplete="name"
+          placeholder="Your name"
+          required
+        />
       </label>
       <label className="text-sm font-semibold text-slate-800">
         Company
@@ -25,25 +31,37 @@ export function InquiryForm() {
           className={inputClass}
           name="company"
           autoComplete="organization"
+          placeholder="Company or brand name"
         />
       </label>
       <label className="text-sm font-semibold text-slate-800">
-        Email
+        Email <span aria-hidden="true">*</span>
         <input
           className={inputClass}
           type="email"
           name="email"
           autoComplete="email"
+          placeholder="name@company.com"
           required
         />
       </label>
       <label className="text-sm font-semibold text-slate-800">
         WhatsApp / Phone
-        <input className={inputClass} name="phone" autoComplete="tel" />
+        <input
+          className={inputClass}
+          name="phone"
+          autoComplete="tel"
+          placeholder="Include country code"
+        />
       </label>
       <label className="text-sm font-semibold text-slate-800">
-        Product Type
-        <select className={inputClass} name="productType" defaultValue="">
+        Product Type <span aria-hidden="true">*</span>
+        <select
+          className={inputClass}
+          name="productType"
+          defaultValue=""
+          required
+        >
           <option value="" disabled>
             Select a product category
           </option>
@@ -73,7 +91,7 @@ export function InquiryForm() {
         />
       </label>
       <label className="text-sm font-semibold text-slate-800 sm:col-span-2">
-        Project Description
+        Project Description <span aria-hidden="true">*</span>
         <textarea
           className={`${inputClass} min-h-36 resize-y py-3`}
           name="projectDescription"
@@ -87,11 +105,11 @@ export function InquiryForm() {
           type="submit"
           className="inline-flex min-h-12 items-center justify-center bg-slate-950 px-7 text-sm font-semibold text-white transition-colors hover:bg-slate-700"
         >
-          Review Inquiry
+          Send Inquiry
         </button>
         {showNotice ? (
           <p className="mt-4 border-l-2 border-slate-900 pl-4 text-sm leading-6 text-slate-600">
-            This form is currently a front-end preview. Your information has not
+            This is currently a front-end form preview. Your inquiry has not
             been sent. Connect an email or CRM service before launch.
           </p>
         ) : null}

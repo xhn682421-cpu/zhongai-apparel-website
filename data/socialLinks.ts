@@ -1,7 +1,39 @@
-export const socialLinks = [
-  { label: "Instagram", href: "https://www.instagram.com/" },
-  { label: "Facebook", href: "https://www.facebook.com/" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/" },
-  { label: "WhatsApp", href: "https://wa.me/000000000000" },
-  { label: "Email", href: "mailto:sales@example.com" },
+export type SocialLink = {
+  id: "instagram" | "facebook" | "linkedin" | "whatsapp" | "email";
+  label: string;
+  href: string;
+  displayValue: string;
+};
+
+export const socialLinks: SocialLink[] = [
+  {
+    id: "instagram",
+    label: "Instagram",
+    href: "https://www.instagram.com/",
+    displayValue: "@yourinstagram",
+  },
+  {
+    id: "facebook",
+    label: "Facebook",
+    href: "https://www.facebook.com/",
+    displayValue: "Your Facebook page",
+  },
+  {
+    id: "linkedin",
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/",
+    displayValue: "Your LinkedIn page",
+  },
+  {
+    id: "whatsapp",
+    label: "WhatsApp",
+    href: "https://wa.me/000000000000",
+    displayValue: "+00 000 000 0000",
+  },
+  {
+    id: "email",
+    label: "Email",
+    href: "mailto:sales@yourdomain.com",
+    displayValue: "sales@yourdomain.com",
+  },
 ];
