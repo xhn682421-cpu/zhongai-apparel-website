@@ -1,8 +1,8 @@
 const advantages = [
   {
-    title: "Factory-direct Manufacturing",
+    title: "70 Digital Circular Machines",
     description:
-      "Work directly with the production team for clearer communication, product coordination, and order follow-up.",
+      "Seamless knitting capacity supports underwear and sportswear development and bulk production in Yiwu.",
   },
   {
     title: "OEM/ODM Development Support",
@@ -10,7 +10,7 @@ const advantages = [
       "Support for sample development, specification review, product adjustments, and preparation for bulk production.",
   },
   {
-    title: "Seamless Knitting Experience",
+    title: "Underwear & Sportswear Focus",
     description:
       "Production focused on seamless underwear, activewear, sports bras, yoga wear, and related knit products.",
   },
@@ -20,9 +20,9 @@ const advantages = [
       "Options for fabric, color, sizing, logo application, labels, and packaging to match your brand requirements.",
   },
   {
-    title: "Production Quality Control",
+    title: "Structured Quality Control",
     description:
-      "Quality checks are carried out during key production stages to support consistent order requirements.",
+      "100% fabric and finished garment inspection stages are supported by AQL 2.5 outgoing quality control.",
   },
   {
     title: "Built for B2B Orders",
@@ -46,12 +46,12 @@ export function WhyChooseUs() {
             id="why-choose-title"
             className="mt-3 text-3xl font-bold leading-tight text-slate-950 sm:text-4xl"
           >
-            Why Choose Yiwu Seamless
+            Why Choose Diyuan Apparel
           </h2>
           <p className="mt-5 max-w-xl text-base leading-7 text-slate-600">
             We help private label brands and sourcing teams develop seamless
-            apparel with factory-direct production, flexible customization, and
-            stable quality control.
+            underwear and sportswear with factory-direct production, flexible
+            customization, and documented quality checks.
           </p>
         </div>
 

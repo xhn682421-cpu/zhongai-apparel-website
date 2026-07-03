@@ -1,33 +1,33 @@
 const capabilities = [
   {
-    title: "Seamless Knitting Production",
+    title: "70 Digital Circular Machines",
     description:
-      "Production support for seamless underwear, activewear, sports bras, yoga wear, and related knit apparel.",
+      "Digital circular seamless knitting capacity for underwear, activewear, sports bras, yoga wear, and knit tops.",
   },
   {
-    title: "Sample Development",
+    title: "Cutting & Sewing Workshop",
     description:
-      "Sample preparation based on product references, specifications, material choices, and branding requirements.",
+      "Garment cutting, sewing, assembly, and finishing support for styles that require additional construction.",
   },
   {
-    title: "Bulk Order Manufacturing",
+    title: "Logo & Wash Label Support",
     description:
-      "Production coordination for approved styles, including material preparation, knitting, finishing, and order follow-up.",
+      "Heat transfer logo and wash label application for private label and OEM/ODM order requirements.",
   },
   {
-    title: "Quality Inspection",
+    title: "Laboratory & Washing Equipment",
     description:
-      "Checks during key production stages and before packing to confirm workmanship and order specifications.",
+      "Laboratory and washing equipment supports material, wash, and product review during development and production.",
   },
   {
-    title: "Packaging Support",
+    title: "Finishing & Needle Detection",
     description:
-      "Support for labels, hangtags, polybags, size identification, and other private label packaging requirements.",
+      "Finishing tables, final garment checks, packing preparation, and needle detection support order completion.",
   },
   {
-    title: "OEM/ODM Coordination",
+    title: "Qualified Dyeing Partners",
     description:
-      "Clear coordination across product development, customization details, samples, production, and delivery preparation.",
+      "Dyeing and finishing are coordinated through qualified production partners based on confirmed order requirements.",
   },
 ];
 
@@ -57,9 +57,9 @@ export function FactoryCapability() {
             </h2>
           </div>
           <p className="max-w-2xl text-base leading-7 text-slate-600">
-            Our production process supports seamless knitting, sample
-            development, bulk production, quality inspection, and packaging for
-            private label and OEM/ODM orders.
+            Our Yiwu production setup combines 70 digital circular seamless
+            knitting machines with cutting, sewing, finishing, laboratory,
+            inspection, branding, and packaging support.
           </p>
         </div>
 

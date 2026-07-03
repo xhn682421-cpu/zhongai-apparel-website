@@ -16,17 +16,18 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Yiwu Seamless | Seamless Apparel Manufacturer in China",
-    template: "%s | Yiwu Seamless",
+    default: "Diyuan Apparel | Seamless Underwear & Sportswear Manufacturer",
+    template: "%s | Diyuan Apparel",
   },
   description:
-    "Factory-direct seamless underwear and activewear manufacturing in Yiwu, China. OEM/ODM support for private label apparel brands.",
+    "Yiwu-based seamless underwear and sportswear manufacturer with 70 digital circular seamless knitting machines and OEM/ODM support.",
   keywords: [
     "seamless underwear manufacturer",
     "seamless activewear manufacturer",
     "OEM seamless apparel",
     "Yiwu seamless apparel factory",
     "private label underwear manufacturer",
+    "Diyuan Apparel",
   ],
 };
 

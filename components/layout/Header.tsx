@@ -5,7 +5,7 @@ const navigation = [
   { label: "Products", href: "/products" },
   { label: "Factory", href: "/factory" },
   { label: "OEM/ODM", href: "/oem-odm" },
-  { label: "Blog", href: "/blog" },
+  { label: "Quality Control", href: "/quality-control" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -16,9 +16,9 @@ export function Header() {
         <Link
           href="/"
           className="text-lg font-bold text-slate-950"
-          aria-label="Yiwu Seamless home"
+          aria-label="Diyuan Apparel home"
         >
-          Yiwu Seamless
+          Diyuan Apparel
         </Link>
 
         <nav className="hidden lg:block" aria-label="Main navigation">

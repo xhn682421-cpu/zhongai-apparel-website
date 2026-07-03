@@ -1,41 +1,41 @@
 const qualityChecks = [
   {
-    title: "Material Check",
+    title: "Yarn Inspection",
     description:
-      "Review material type, color direction, and relevant order details before production preparation moves forward.",
+      "Yarn and material details are checked before knitting preparation begins.",
   },
   {
-    title: "Sample Review",
+    title: "Raw White Fabric Inspection",
     description:
-      "Confirm the approved sample for appearance, construction, branding, and agreed customization details.",
+      "Raw white fabric is subject to 100% inspection before dyeing and finishing coordination.",
   },
   {
-    title: "Size & Measurement Check",
+    title: "Dyed Fabric Inspection",
     description:
-      "Compare key garment measurements and size identification with the confirmed specification requirements.",
+      "Dyed fabric is subject to 100% inspection before the next garment production stage.",
   },
   {
-    title: "Workmanship Inspection",
+    title: "Finished Garment Inspection",
     description:
-      "Check knitting, seams, finishing, logo application, and visible workmanship during production and finishing.",
+      "Finished garments are subject to 100% inspection for workmanship and confirmed order details.",
   },
   {
-    title: "Bulk Production Check",
+    title: "AQL 2.5 Outgoing Inspection",
     description:
-      "Review production output at key stages to identify inconsistencies before the order is fully completed.",
+      "Outgoing quality control is carried out based on AQL 2.5 before shipment release.",
   },
   {
-    title: "Packing Review",
+    title: "Needle Detection",
     description:
-      "Confirm labels, size markings, quantities, polybags, and packing details before final shipment preparation.",
+      "Needle detection supports final product safety checks before packing and shipment preparation.",
   },
 ];
 
 const inspectionStages = [
-  "Material Preparation",
-  "Pre-production Sample",
-  "In-line Production",
-  "Final Order Review",
+  "Yarn & Material",
+  "Raw White Fabric 100%",
+  "Dyed Fabric 100%",
+  "Garment 100% + AQL 2.5 OQC",
 ];
 
 export function QualityControl() {
@@ -58,9 +58,9 @@ export function QualityControl() {
             </h2>
           </div>
           <p className="max-w-2xl text-base leading-7 text-slate-600">
-            We support quality checks across material preparation, sample
-            review, bulk production, sizing, workmanship, packing, and final
-            order confirmation.
+            Our quality process covers yarn and material checking, 100% raw
+            white fabric inspection, 100% dyed fabric inspection, 100% final
+            garment inspection, AQL 2.5 OQC, and needle detection.
           </p>
         </div>
 

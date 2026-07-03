@@ -6,15 +6,23 @@ const productCategories = [
     description:
       "Factory-made seamless underwear with options for fabric, color, sizing, branding, and retail packaging.",
     customers: "Private label brands, importers, and wholesalers",
-    href: "/products/seamless-underwear",
+    href: "/products#seamless-underwear",
     placeholderClass: "bg-slate-100",
+  },
+  {
+    name: "Women's Panties",
+    description:
+      "Women's seamless panties developed for everyday, no-show, comfort, and private label underwear programs.",
+    customers: "Underwear brands, retailers, and wholesalers",
+    href: "/products#womens-panties",
+    placeholderClass: "bg-gray-100",
   },
   {
     name: "Seamless Activewear",
     description:
       "Coordinated seamless activewear developed for training collections, performance ranges, and custom brand programs.",
     customers: "Activewear brands, sportswear buyers, and distributors",
-    href: "/products/seamless-activewear",
+    href: "/products#seamless-activewear",
     placeholderClass: "bg-zinc-100",
   },
   {
@@ -22,7 +30,7 @@ const productCategories = [
     description:
       "Custom seamless sports bras with flexible support, structure, color, logo, and matching-set development.",
     customers: "Fitness brands, private labels, and product developers",
-    href: "/products/sports-bras",
+    href: "/products#sports-bra",
     placeholderClass: "bg-stone-100",
   },
   {
@@ -30,7 +38,7 @@ const productCategories = [
     description:
       "Seamless yoga wear manufacturing for coordinated collections, including bras, leggings, shorts, and tops.",
     customers: "Yoga wear brands, retailers, and sourcing teams",
-    href: "/products/yoga-wear",
+    href: "/products#yoga-wear",
     placeholderClass: "bg-neutral-100",
   },
 ];
@@ -59,7 +67,7 @@ export function ProductCategories() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {productCategories.map((category, index) => (
             <article
               key={category.name}

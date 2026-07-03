@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "What products do you mainly manufacture?",
     answer:
-      "Our main categories include seamless underwear, seamless activewear, sports bras, yoga wear, knit tops, and related private label seamless apparel.",
+      "Our main categories include seamless underwear, women's panties, seamless activewear, sports bras, yoga wear, seamless knit tops, and related private label apparel.",
   },
   {
     question: "Can we customize fabric, color, logo, and packaging?",

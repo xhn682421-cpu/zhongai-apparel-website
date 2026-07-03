@@ -1,30 +1,35 @@
 import Link from "next/link";
+import { socialLinks } from "@/data/socialLinks";
 
 const productLinks = [
-  { label: "Seamless Underwear", href: "/products/seamless-underwear" },
-  { label: "Seamless Activewear", href: "/products/seamless-activewear" },
-  { label: "Sports Bras", href: "/products/sports-bras" },
-  { label: "Yoga Wear", href: "/products/yoga-wear" },
+  { label: "Seamless Underwear", href: "/products#seamless-underwear" },
+  { label: "Women's Panties", href: "/products#womens-panties" },
+  { label: "Seamless Activewear", href: "/products#seamless-activewear" },
+  { label: "Sports Bra", href: "/products#sports-bra" },
+  { label: "Yoga Wear", href: "/products#yoga-wear" },
 ];
 
 const contactLinks = [
   { label: "Send an Inquiry", href: "/contact" },
   { label: "OEM/ODM Service", href: "/oem-odm" },
-  { label: "About Our Factory", href: "/factory" },
+  { label: "Factory Capability", href: "/factory" },
+  { label: "Quality Control", href: "/quality-control" },
 ];
 
 export function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-slate-950 text-slate-300">
-      <div className="site-container grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr]">
+      <div className="site-container grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr]">
         <div className="max-w-md">
           <Link href="/" className="text-lg font-bold text-white">
-            Yiwu Seamless
+            Diyuan Apparel
           </Link>
           <p className="mt-4 text-sm leading-7 text-slate-400">
-            Factory-direct seamless apparel manufacturing in Yiwu, China, with
-            OEM/ODM support for underwear, activewear, yoga wear, and private
-            label collections.
+            Yiwu-based seamless underwear and sportswear manufacturing with 70
+            digital circular seamless knitting machines and OEM/ODM support.
+          </p>
+          <p className="mt-3 text-xs leading-6 text-slate-500">
+            Yiwu Love Clothing Co., Ltd.
           </p>
         </div>
 
@@ -59,11 +64,33 @@ export function Footer() {
             ))}
           </ul>
         </div>
+
+        <div>
+          <h2 className="text-sm font-semibold text-white">Connect</h2>
+          <ul className="mt-4 space-y-3 text-sm">
+            {socialLinks.map((item) => (
+              <li key={item.label}>
+                <a
+                  href={item.href}
+                  className="transition-colors hover:text-white"
+                  target={item.href.startsWith("http") ? "_blank" : undefined}
+                  rel={
+                    item.href.startsWith("http")
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
 
       <div className="border-t border-slate-800">
         <div className="site-container py-5 text-sm text-slate-500">
-          &copy; {new Date().getFullYear()} Yiwu Seamless. All rights reserved.
+          &copy; {new Date().getFullYear()} Diyuan Apparel. All rights reserved.
         </div>
       </div>
     </footer>
