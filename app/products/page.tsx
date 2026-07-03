@@ -4,9 +4,12 @@ import { PageHero } from "@/components/layout/PageHero";
 import { PageCTA } from "@/components/sections/PageCTA";
 
 export const metadata: Metadata = {
-  title: "Seamless Apparel Products",
+  title: "Seamless Underwear & Activewear Products",
   description:
-    "Explore seamless underwear, women's panties, activewear, sports bras, and yoga wear for OEM/ODM and private label production.",
+    "Explore seamless underwear, women's panties, activewear, sports bras, and yoga wear for OEM/ODM and private label manufacturing in China.",
+  alternates: {
+    canonical: "/products",
+  },
 };
 
 const products = [

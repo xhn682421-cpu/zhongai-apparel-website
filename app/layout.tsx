@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,20 +16,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Diyuan Apparel | Seamless Underwear & Sportswear Manufacturer",
+    default: "Seamless Underwear & Sportswear Manufacturer China | Diyuan Apparel",
     template: "%s | Diyuan Apparel",
   },
   description:
-    "Yiwu-based seamless underwear and sportswear manufacturer with 70 digital circular seamless knitting machines and OEM/ODM support.",
+    "Diyuan Apparel is a Yiwu seamless underwear and sportswear manufacturer with 70 digital circular knitting machines and OEM/ODM support.",
   keywords: [
     "seamless underwear manufacturer",
     "seamless activewear manufacturer",
-    "OEM seamless apparel",
-    "Yiwu seamless apparel factory",
+    "seamless apparel manufacturer",
+    "sportswear manufacturer China",
+    "OEM ODM seamless underwear",
     "private label underwear manufacturer",
-    "Diyuan Apparel",
+    "Yiwu underwear factory",
+    "AQL 2.5 quality control",
   ],
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({

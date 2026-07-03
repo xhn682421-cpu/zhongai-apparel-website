@@ -3,9 +3,12 @@ import { PageHero } from "@/components/layout/PageHero";
 import { PageCTA } from "@/components/sections/PageCTA";
 
 export const metadata: Metadata = {
-  title: "OEM/ODM Seamless Apparel Service",
+  title: "OEM/ODM Seamless Underwear Manufacturing",
   description:
-    "OEM/ODM seamless apparel development with fabric, color, size, logo, label, packaging, samples, and bulk production support.",
+    "OEM/ODM seamless underwear and activewear manufacturing with fabric, color, size, logo, label, packaging, sample, and bulk production support.",
+  alternates: {
+    canonical: "/oem-odm",
+  },
 };
 
 const services = [

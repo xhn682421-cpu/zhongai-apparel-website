@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import { InquiryForm } from "@/components/sections/InquiryForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Send Inquiry",
+  title: "Contact Seamless Apparel Manufacturer",
   description:
-    "Contact Diyuan Apparel about seamless underwear and sportswear OEM/ODM manufacturing in Yiwu, China.",
+    "Contact Diyuan Apparel in Yiwu, China for seamless underwear, activewear, sportswear, private label, and OEM/ODM manufacturing inquiries.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {

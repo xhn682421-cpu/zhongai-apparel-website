@@ -3,9 +3,12 @@ import { PageHero } from "@/components/layout/PageHero";
 import { PageCTA } from "@/components/sections/PageCTA";
 
 export const metadata: Metadata = {
-  title: "Seamless Apparel Factory in Yiwu",
+  title: "Yiwu Seamless Underwear Factory",
   description:
-    "Explore Diyuan Apparel's 70 digital circular seamless knitting machines, garment workshops, showrooms, laboratory, and production support in Yiwu.",
+    "Visit Diyuan Apparel's Yiwu underwear factory with 70 digital circular seamless knitting machines, garment workshops, laboratory, and showrooms.",
+  alternates: {
+    canonical: "/factory",
+  },
 };
 
 const facilities = [

@@ -3,9 +3,12 @@ import { PageHero } from "@/components/layout/PageHero";
 import { PageCTA } from "@/components/sections/PageCTA";
 
 export const metadata: Metadata = {
-  title: "Seamless Apparel Quality Control",
+  title: "AQL 2.5 Apparel Quality Control",
   description:
-    "Diyuan Apparel quality control covers yarn, material, raw white fabric, dyed fabric, finished garments, AQL 2.5 OQC, and needle detection.",
+    "See Diyuan Apparel's quality process for yarn, fabric, finished garments, 100% inspections, AQL 2.5 outgoing control, and needle detection.",
+  alternates: {
+    canonical: "/quality-control",
+  },
 };
 
 const checks = [
