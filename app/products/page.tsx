@@ -63,7 +63,7 @@ export default function ProductsPage() {
         title="Seamless apparel manufacturing for private label programs"
         description="Diyuan Apparel supports product development and bulk production across seamless underwear and sportswear categories for overseas brands, wholesalers, and sourcing teams."
         secondaryHref="/oem-odm"
-        secondaryLabel="Explore OEM/ODM"
+        secondaryLabel="Get OEM/ODM Support"
       />
 
       <section className="bg-white py-16 sm:py-20">

@@ -1,8 +1,8 @@
 const advantages = [
   {
-    title: "70 Digital Circular Machines",
+    title: "Yiwu-based Production",
     description:
-      "Seamless knitting capacity supports underwear and sportswear development and bulk production in Yiwu.",
+      "Direct coordination with our Yiwu production team supports clearer development, order follow-up, and bulk manufacturing.",
   },
   {
     title: "OEM/ODM Development Support",
@@ -22,7 +22,7 @@ const advantages = [
   {
     title: "Structured Quality Control",
     description:
-      "100% fabric and finished garment inspection stages are supported by AQL 2.5 outgoing quality control.",
+      "Raw white fabric, dyed fabric, and final garments undergo 100% inspection, supported by AQL 2.5 outgoing quality control.",
   },
   {
     title: "Built for B2B Orders",

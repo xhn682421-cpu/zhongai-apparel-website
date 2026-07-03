@@ -5,7 +5,7 @@ import { PageCTA } from "@/components/sections/PageCTA";
 export const metadata: Metadata = {
   title: "Yiwu Seamless Underwear Factory",
   description:
-    "Visit Diyuan Apparel's Yiwu underwear factory with 70 digital circular seamless knitting machines, garment workshops, laboratory, and showrooms.",
+    "Explore Diyuan Apparel's Yiwu underwear factory with 70 digital circular seamless knitting machines, garment workshops, laboratory, and showrooms.",
   alternates: {
     canonical: "/factory",
   },

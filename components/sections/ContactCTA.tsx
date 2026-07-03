@@ -42,7 +42,7 @@ export function ContactCTA() {
               href="#product-categories"
               className="inline-flex min-h-12 items-center justify-center border border-slate-400 bg-white px-6 text-sm font-semibold text-slate-950 transition-colors hover:border-slate-600 hover:bg-slate-50"
             >
-              View Product Categories
+              View Products
             </Link>
           </div>
         </div>
