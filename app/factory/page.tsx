@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "Explore Diyuan Apparel's Yiwu underwear factory with 70 digital circular seamless knitting machines, garment workshops, laboratory, and showrooms.",
   alternates: {
     canonical: "/factory",
+    languages: { en: "/factory", "zh-CN": "/zh/factory" },
   },
 };
 

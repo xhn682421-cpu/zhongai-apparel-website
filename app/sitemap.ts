@@ -8,6 +8,12 @@ const routes = [
   "/oem-odm",
   "/quality-control",
   "/contact",
+  "/zh",
+  "/zh/products",
+  "/zh/factory",
+  "/zh/oem-odm",
+  "/zh/quality-control",
+  "/zh/contact",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

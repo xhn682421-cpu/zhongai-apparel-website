@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "Contact Diyuan Apparel in Yiwu, China for seamless underwear, activewear, sportswear, private label, and OEM/ODM manufacturing inquiries.",
   alternates: {
     canonical: "/contact",
+    languages: { en: "/contact", "zh-CN": "/zh/contact" },
   },
 };
 

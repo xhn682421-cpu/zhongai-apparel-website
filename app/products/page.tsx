@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     "Explore seamless underwear, women's panties, activewear, sports bras, and yoga wear for OEM/ODM and private label manufacturing in China.",
   alternates: {
     canonical: "/products",
+    languages: { en: "/products", "zh-CN": "/zh/products" },
   },
 };
 

@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     "Diyuan Apparel is a Yiwu seamless underwear and sportswear manufacturer with 70 digital circular knitting machines and OEM/ODM support.",
   alternates: {
     canonical: "/",
+    languages: { en: "/", "zh-CN": "/zh" },
   },
 };
 

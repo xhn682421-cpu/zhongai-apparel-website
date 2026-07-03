@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "See Diyuan Apparel's quality process for yarn, fabric, finished garments, 100% inspections, AQL 2.5 outgoing control, and needle detection.",
   alternates: {
     canonical: "/quality-control",
+    languages: { en: "/quality-control", "zh-CN": "/zh/quality-control" },
   },
 };
 

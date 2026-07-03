@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "OEM/ODM seamless underwear and activewear manufacturing with fabric, color, size, logo, label, packaging, sample, and bulk production support.",
   alternates: {
     canonical: "/oem-odm",
+    languages: { en: "/oem-odm", "zh-CN": "/zh/oem-odm" },
   },
 };
 

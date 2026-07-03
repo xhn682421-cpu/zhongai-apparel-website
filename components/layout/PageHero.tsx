@@ -4,6 +4,8 @@ type PageHeroProps = {
   eyebrow: string;
   title: string;
   description: string;
+  primaryHref?: string;
+  primaryLabel?: string;
   secondaryHref?: string;
   secondaryLabel?: string;
 };
@@ -12,6 +14,8 @@ export function PageHero({
   eyebrow,
   title,
   description,
+  primaryHref = "/contact",
+  primaryLabel = "Send Inquiry",
   secondaryHref,
   secondaryLabel,
 }: PageHeroProps) {
@@ -30,10 +34,10 @@ export function PageHero({
           <p className="text-base leading-7 text-slate-600">{description}</p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <Link
-              href="/contact"
+              href={primaryHref}
               className="inline-flex min-h-12 items-center justify-center bg-slate-950 px-6 text-sm font-semibold text-white transition-colors hover:bg-slate-700"
             >
-              Send Inquiry
+              {primaryLabel}
             </Link>
             {secondaryHref && secondaryLabel ? (
               <Link
