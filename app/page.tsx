@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { ContactCTA } from "@/components/sections/ContactCTA";
-import { FactoryCapability } from "@/components/sections/FactoryCapability";
 import { FAQ } from "@/components/sections/FAQ";
+import { FactoryPreview } from "@/components/sections/FactoryPreview";
 import { Hero } from "@/components/sections/Hero";
 import { OemProcess } from "@/components/sections/OemProcess";
 import { ProductCategories } from "@/components/sections/ProductCategories";
 import { QualityControl } from "@/components/sections/QualityControl";
-import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+import { SampleLeadTime } from "@/components/sections/SampleLeadTime";
 
 export const metadata: Metadata = {
   title: {
@@ -25,10 +25,10 @@ export default function Home() {
     <>
       <Hero />
       <ProductCategories />
-      <WhyChooseUs />
-      <FactoryCapability />
+      <FactoryPreview />
       <OemProcess />
       <QualityControl />
+      <SampleLeadTime />
       <FAQ />
       <ContactCTA />
     </>

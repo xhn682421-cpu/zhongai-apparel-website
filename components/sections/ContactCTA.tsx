@@ -1,65 +1,53 @@
 import Link from "next/link";
+import { ArrowUpRight, Check, MessageSquareText } from "lucide-react";
+import { MotionReveal } from "@/components/ui/MotionReveal";
 
 const projectSupport = [
   "OEM/ODM development support",
-  "Fabric, color, logo, and packaging customization",
-  "Support for private label and wholesale orders",
+  "Fabric, color, logo, label, and packaging customization",
+  "Private label and wholesale order review",
 ];
 
 export function ContactCTA() {
   return (
-    <section
-      className="border-y border-slate-300 bg-slate-100 py-18 sm:py-24"
-      aria-labelledby="contact-cta-title"
-    >
+    <section className="bg-[#1f1916] py-20 text-[#f8f1e8] sm:py-24" aria-labelledby="contact-cta-title">
       <div className="site-container">
-        <div className="grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-end lg:gap-16">
+        <MotionReveal className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-20">
           <div>
-            <p className="text-sm font-semibold uppercase text-slate-600">
-              Discuss Your Requirements
+            <div className="flex size-11 items-center justify-center border border-white/15 text-[#c7ae96]">
+              <MessageSquareText className="size-5" aria-hidden="true" />
+            </div>
+            <p className="mt-7 text-xs font-semibold uppercase text-[#b9aa9a]">
+              Start a Project
             </p>
-            <h2
-              id="contact-cta-title"
-              className="mt-3 max-w-3xl text-3xl font-bold leading-tight text-slate-950 sm:text-4xl"
-            >
-              Start Your Seamless Apparel Project
+            <h2 id="contact-cta-title" className="mt-4 max-w-3xl text-3xl font-bold leading-tight sm:text-5xl">
+              Bring your next seamless apparel project to the factory floor
             </h2>
-            <p className="mt-5 max-w-3xl text-base leading-7 text-slate-600">
+            <p className="mt-6 max-w-2xl text-base leading-7 text-[#cfc3b5]">
               Tell us your product idea, target market, fabric preference,
-              quantity, and customization needs. Our team can help review your
-              requirements and provide OEM/ODM support.
+              quantity, and customization needs for an initial OEM/ODM review.
             </p>
           </div>
-
-          <div className="flex flex-col gap-3 sm:flex-row lg:justify-end">
-            <Link
-              href="/contact"
-              className="inline-flex min-h-12 items-center justify-center bg-slate-950 px-6 text-sm font-semibold text-white transition-colors hover:bg-slate-700"
-            >
-              Send Inquiry
-            </Link>
-            <Link
-              href="#product-categories"
-              className="inline-flex min-h-12 items-center justify-center border border-slate-400 bg-white px-6 text-sm font-semibold text-slate-950 transition-colors hover:border-slate-600 hover:bg-slate-50"
-            >
-              View Products
-            </Link>
+          <div>
+            <ul className="border-t border-white/15">
+              {projectSupport.map((item) => (
+                <li key={item} className="flex gap-3 border-b border-white/15 py-4 text-sm text-[#ded3c7]">
+                  <Check className="mt-0.5 size-4 shrink-0 text-[#c7ae96]" aria-hidden="true" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 bg-[#f5ecdf] px-6 text-sm font-semibold text-[#211b17] transition-colors hover:bg-white">
+                Send Inquiry
+                <ArrowUpRight className="size-4" aria-hidden="true" />
+              </Link>
+              <Link href="/products" className="inline-flex min-h-12 items-center justify-center border border-white/20 px-6 text-sm font-semibold text-[#f8f1e8] transition-colors hover:bg-white/5">
+                View Products
+              </Link>
+            </div>
           </div>
-        </div>
-
-        <ul className="mt-10 grid border-t border-slate-300 sm:grid-cols-3">
-          {projectSupport.map((item) => (
-            <li
-              key={item}
-              className="flex min-h-20 items-center gap-3 border-b border-slate-300 py-4 sm:border-b-0 sm:border-r sm:px-5 sm:first:pl-0 sm:last:border-r-0 sm:last:pr-0"
-            >
-              <span className="size-2 shrink-0 bg-slate-950" aria-hidden="true" />
-              <span className="text-sm font-semibold leading-6 text-slate-800">
-                {item}
-              </span>
-            </li>
-          ))}
-        </ul>
+        </MotionReveal>
       </div>
     </section>
   );
