@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHero } from "@/components/layout/PageHero";
-import { PageCTA } from "@/components/sections/PageCTA";
+import {
+  Activity,
+  ArrowUpRight,
+  Dumbbell,
+  HeartPulse,
+  ScanLine,
+  Shirt,
+} from "lucide-react";
+import { MotionReveal } from "@/components/ui/MotionReveal";
 
 export const metadata: Metadata = {
   title: "Seamless Underwear & Activewear Products",
@@ -18,113 +25,158 @@ const products = [
     id: "seamless-underwear",
     name: "Seamless Underwear",
     description:
-      "Seamless underwear manufacturing for comfort-focused, no-show, everyday, and private label collections.",
-    customization: "Yarn, fabric composition, color, size, waistband, logo, label, and packaging",
-    customers: "Underwear brands, importers, wholesalers, and retail programs",
-  },
-  {
-    id: "womens-panties",
-    name: "Women's Panties",
-    description:
-      "Women's seamless panties developed for different rises, coverage, surface structures, and market positioning.",
-    customization: "Style, knit structure, color, size range, logo, wash label, and private label packing",
-    customers: "Private label underwear brands, retailers, and distributors",
-  },
-  {
-    id: "seamless-activewear",
-    name: "Seamless Activewear",
-    description:
-      "Seamless activewear for training and performance collections, including coordinated tops, leggings, and shorts.",
-    customization: "Knit zones, fabric blend, color, sizing, logo placement, labels, and collection packaging",
-    customers: "Activewear brands, sportswear buyers, and product developers",
-  },
-  {
-    id: "sports-bra",
-    name: "Sports Bra",
-    description:
-      "Seamless sports bra development for private label fitness, studio, and coordinated activewear ranges.",
-    customization: "Support structure, straps, pads, color, size, heat transfer logo, wash label, and packaging",
-    customers: "Fitness brands, yoga brands, sportswear retailers, and wholesalers",
+      "Comfort-led seamless underwear for no-show, everyday, and private label programs.",
+    customization:
+      "Fabric composition, color, waistband, logo, wash label, and packaging.",
+    customers: "Underwear brands, retailers, importers, and wholesalers.",
+    icon: ScanLine,
   },
   {
     id: "yoga-wear",
     name: "Yoga Wear",
     description:
-      "Seamless yoga wear production for bras, leggings, shorts, and tops designed as individual styles or matching sets.",
-    customization: "Fabric hand feel, knit texture, color, size, logo, label, and branded packing",
-    customers: "Yoga wear brands, studio labels, retailers, and sourcing teams",
+      "Seamless yoga bras, leggings, shorts, and tops developed as individual styles or matching sets.",
+    customization:
+      "Fabric handfeel, knit texture, colorways, size range, logo, and packing.",
+    customers: "Yoga labels, studio lines, activewear buyers, and sourcing teams.",
+    icon: Activity,
+  },
+  {
+    id: "sports-bra",
+    name: "Sports Bras",
+    description:
+      "Seamless sports bra development for private label fitness and coordinated activewear ranges.",
+    customization:
+      "Support structure, pads, straps, color, size, heat transfer logo, and labels.",
+    customers: "Fitness brands, sports retailers, yoga brands, and wholesalers.",
+    icon: HeartPulse,
+  },
+  {
+    id: "seamless-activewear",
+    name: "Activewear",
+    description:
+      "Seamless training collections including performance tops, leggings, shorts, and matching sets.",
+    customization:
+      "Knit zones, fabric blend, sizing, color, logo placement, labels, and packing.",
+    customers: "Sportswear brands, product developers, importers, and distributors.",
+    icon: Dumbbell,
+  },
+  {
+    id: "womens-panties",
+    name: "Women's Panties",
+    description:
+      "Women's seamless panties developed for different rises, coverage, textures, and market positions.",
+    customization:
+      "Style, knit structure, color, size grading, logo, wash label, and private label packing.",
+    customers: "Private label underwear brands, retailers, and wholesale programs.",
+    icon: Shirt,
   },
 ];
 
 export default function ProductsPage() {
   return (
     <>
-      <PageHero
-        eyebrow="Product Range"
-        title="Seamless apparel manufacturing for private label programs"
-        description="Diyuan Apparel supports product development and bulk production across seamless underwear and sportswear categories for overseas brands, wholesalers, and sourcing teams."
-        secondaryHref="/oem-odm"
-        secondaryLabel="Get OEM/ODM Support"
-      />
-
-      <section className="bg-white py-16 sm:py-20">
-        <div className="site-container space-y-8">
-          {products.map((product, index) => (
-            <article
-              id={product.id}
-              key={product.id}
-              className="scroll-mt-6 border-t border-slate-300 pt-8"
-            >
-              <div className="grid gap-8 lg:grid-cols-[0.55fr_1.45fr] lg:gap-14">
-                <div
-                  className="flex aspect-[4/3] items-end bg-slate-100 p-5 text-xs font-semibold text-slate-500"
-                  role="img"
-                  aria-label={`${product.name} image placeholder`}
-                >
-                  0{index + 1} / Product image placeholder
-                </div>
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-950 sm:text-3xl">
-                    {product.name}
-                  </h2>
-                  <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
-                    {product.description}
-                  </p>
-                  <dl className="mt-6 grid gap-5 border-y border-slate-200 py-5 sm:grid-cols-2">
-                    <div>
-                      <dt className="text-xs font-semibold uppercase text-slate-500">
-                        Customization
-                      </dt>
-                      <dd className="mt-2 text-sm leading-6 text-slate-700">
-                        {product.customization}
-                      </dd>
-                    </div>
-                    <div>
-                      <dt className="text-xs font-semibold uppercase text-slate-500">
-                        Suitable For
-                      </dt>
-                      <dd className="mt-2 text-sm leading-6 text-slate-700">
-                        {product.customers}
-                      </dd>
-                    </div>
-                  </dl>
-                  <Link
-                    href={`/contact?product=${encodeURIComponent(product.name)}`}
-                    className="mt-6 inline-flex min-h-11 items-center justify-center bg-slate-950 px-5 text-sm font-semibold text-white transition-colors hover:bg-slate-700"
-                  >
-                    Send Inquiry
-                  </Link>
-                </div>
-              </div>
-            </article>
-          ))}
+      <section className="overflow-hidden bg-[#f5efe5] py-16 text-[#211c18] sm:py-20">
+        <div className="site-container grid gap-10 lg:grid-cols-[1fr_0.72fr] lg:items-end lg:gap-16">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              Product Range
+            </p>
+            <h1 className="mt-4 max-w-4xl text-4xl font-bold leading-[1.08] sm:text-5xl">
+              Seamless apparel categories for private label manufacturing
+            </h1>
+          </MotionReveal>
+          <MotionReveal delay={0.08}>
+            <p className="text-base leading-7 text-[#6f655c]">
+              Diyuan Apparel supports product development and bulk production
+              across seamless underwear and sportswear categories for overseas
+              brands, wholesalers, and sourcing teams.
+            </p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <Link
+                href="/contact"
+                className="inline-flex min-h-12 items-center justify-center gap-2 bg-[#211b17] px-6 text-sm font-semibold text-[#fffaf3] transition-colors hover:bg-[#3b3029]"
+              >
+                Send Inquiry
+                <ArrowUpRight className="size-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/oem-odm"
+                className="inline-flex min-h-12 items-center justify-center border border-[#a99887] px-6 text-sm font-semibold text-[#2a231e] transition-colors hover:bg-[#e8ddcf]"
+              >
+                Get OEM/ODM Support
+              </Link>
+            </div>
+          </MotionReveal>
         </div>
       </section>
 
-      <PageCTA
-        title="Discuss a product category with our team"
-        description="Share a reference style, specification sheet, target quantity, and customization requirements for an initial manufacturing review."
-      />
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {products.map((product, index) => {
+              const Icon = product.icon;
+              return (
+                <MotionReveal key={product.id} delay={index * 0.05}>
+                  <article
+                    id={product.id}
+                    className="group flex min-h-[31rem] scroll-mt-28 flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(54,43,34,0.1)]"
+                  >
+                    <div
+                      className="flex aspect-[4/3] flex-col justify-between bg-[#e6dbce] p-5"
+                      role="img"
+                      aria-label={`${product.name} image placeholder`}
+                    >
+                      <span className="text-xs font-semibold text-[#77695d]">
+                        PRODUCT / {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <Icon className="size-10 text-[#302720]" strokeWidth={1.5} aria-hidden="true" />
+                    </div>
+                    <div className="flex flex-1 flex-col p-5">
+                      <h2 className="text-xl font-semibold text-[#211c18]">
+                        {product.name}
+                      </h2>
+                      <p className="mt-3 text-sm leading-6 text-[#6c6259]">
+                        {product.description}
+                      </p>
+                      <div className="mt-5 space-y-4 border-t border-[#ddd2c6] pt-4">
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                            Suitable For
+                          </p>
+                          <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                            {product.customers}
+                          </p>
+                        </div>
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                            Customization Options
+                          </p>
+                          <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                            {product.customization}
+                          </p>
+                        </div>
+                      </div>
+                      <div className="mt-auto flex flex-wrap gap-4 pt-6 text-sm font-semibold text-[#302720]">
+                        <Link
+                          href={`/contact?product=${encodeURIComponent(product.name)}`}
+                          className="inline-flex items-center gap-2"
+                        >
+                          Send Inquiry
+                          <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                        </Link>
+                        <Link href={`#${product.id}`} className="text-[#75685d]">
+                          View Details
+                        </Link>
+                      </div>
+                    </div>
+                  </article>
+                </MotionReveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
     </>
   );
 }
