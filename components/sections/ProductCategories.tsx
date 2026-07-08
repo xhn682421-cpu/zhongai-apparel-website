@@ -11,7 +11,8 @@ const productCategories = [
     name: "Seamless Underwear",
     description:
       "Comfort-led seamless panties for no-show, everyday, and private label underwear programs.",
-    customers: "Underwear brands, retailers, and wholesalers",
+    customers: "Suitable for underwear brands, retailers, importers, and wholesalers.",
+    customization: "Fabric, color, waistband, logo, wash label, and packaging options.",
     href: "/products#seamless-underwear",
     icon: ScanLine,
     code: "UNDERWEAR / 01",
@@ -20,7 +21,8 @@ const productCategories = [
     name: "Yoga Wear",
     description:
       "Seamless bras, leggings, shorts, and tops developed as individual styles or coordinated sets.",
-    customers: "Yoga labels, studios, and sourcing teams",
+    customers: "Suitable for yoga labels, studio lines, and activewear sourcing teams.",
+    customization: "Fabric handfeel, colorways, size range, logo placement, and packing.",
     href: "/products#yoga-wear",
     icon: Activity,
     code: "YOGA / 02",
@@ -29,7 +31,8 @@ const productCategories = [
     name: "Sports Bras",
     description:
       "Custom seamless sports bras with options for structure, pads, straps, color, and branding.",
-    customers: "Fitness and activewear brands",
+    customers: "Suitable for fitness brands, sports retailers, and private label programs.",
+    customization: "Support for pads, straps, support level, logo, label, and packaging.",
     href: "/products#sports-bra",
     icon: HeartPulse,
     code: "SPORTS BRA / 03",
@@ -38,7 +41,8 @@ const productCategories = [
     name: "Activewear",
     description:
       "Seamless training collections including performance tops, leggings, shorts, and matching sets.",
-    customers: "Sportswear buyers and product developers",
+    customers: "Suitable for sportswear buyers, product developers, and wholesalers.",
+    customization: "Fabric structure, color, size grading, logo, care label, and packing.",
     href: "/products#seamless-activewear",
     icon: Dumbbell,
     code: "ACTIVEWEAR / 04",
@@ -76,7 +80,7 @@ export function ProductCategories() {
             return (
               <MotionReveal key={category.name} delay={index * 0.06}>
                 <motion.article
-                  className="group flex min-h-105 flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)]"
+                  className="group flex min-h-[33rem] flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)]"
                   whileHover={reduceMotion ? undefined : { y: -7 }}
                   transition={{ duration: 0.25, ease: "easeOut" }}
                 >
@@ -94,9 +98,24 @@ export function ProductCategories() {
                     <p className="mt-3 text-sm leading-6 text-[#6c6259]">
                       {category.description}
                     </p>
-                    <p className="mt-5 border-t border-[#ddd2c6] pt-4 text-xs leading-5 text-[#776b60]">
-                      {category.customers}
-                    </p>
+                    <div className="mt-5 space-y-4 border-t border-[#ddd2c6] pt-4">
+                      <div>
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                          Buyer fit
+                        </p>
+                        <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                          {category.customers}
+                        </p>
+                      </div>
+                      <div>
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                          Customizable
+                        </p>
+                        <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                          {category.customization}
+                        </p>
+                      </div>
+                    </div>
                     <Link
                       href={category.href}
                       className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-[#302720]"
