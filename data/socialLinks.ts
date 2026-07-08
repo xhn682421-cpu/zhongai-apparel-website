@@ -3,37 +3,47 @@ export type SocialLink = {
   label: string;
   href: string;
   displayValue: string;
+  enabled: boolean;
 };
 
 export const socialLinks: SocialLink[] = [
   {
     id: "instagram",
     label: "Instagram",
-    href: "https://www.instagram.com/",
-    displayValue: "@yourinstagram",
+    href: "",
+    displayValue: "",
+    enabled: false,
   },
   {
     id: "facebook",
     label: "Facebook",
-    href: "https://www.facebook.com/",
-    displayValue: "Your Facebook page",
+    href: "",
+    displayValue: "",
+    enabled: false,
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    href: "https://www.linkedin.com/",
-    displayValue: "Your LinkedIn page",
+    href: "",
+    displayValue: "",
+    enabled: false,
   },
   {
     id: "whatsapp",
     label: "WhatsApp",
-    href: "https://wa.me/000000000000",
-    displayValue: "+00 000 000 0000",
+    href: "",
+    displayValue: "",
+    enabled: false,
   },
   {
     id: "email",
     label: "Email",
-    href: "mailto:sales@yourdomain.com",
-    displayValue: "sales@yourdomain.com",
+    href: "",
+    displayValue: "",
+    enabled: false,
   },
 ];
+
+export const activeSocialLinks = socialLinks.filter(
+  (item) => item.enabled && item.href && item.displayValue,
+);

@@ -3,7 +3,7 @@ import type { LucideIcon } from "lucide-react";
 import { ArrowUpRight, Building2, Mail, MapPin, MessageSquareText } from "lucide-react";
 import { InquiryForm } from "@/components/sections/InquiryForm";
 import { MotionReveal } from "@/components/ui/MotionReveal";
-import { socialLinks } from "@/data/socialLinks";
+import { activeSocialLinks } from "@/data/socialLinks";
 
 export const metadata: Metadata = {
   title: "Contact Seamless Apparel Manufacturer",
@@ -74,37 +74,39 @@ export default function ContactPage() {
               <h2 className="text-xl font-bold">Direct Contact</h2>
             </div>
             <p className="mt-3 text-sm leading-6 text-[#cfc3b5]">
-              Use the inquiry form or contact our team through the placeholder
-              channels below. The links can be replaced with real accounts later.
+              Contact details will be updated after official sales channels are
+              confirmed.
             </p>
-            <ul className="mt-5 divide-y divide-white/10">
-              {socialLinks.map((item) => (
-                <li key={item.id} className="py-4">
-                  <a
-                    href={item.href}
-                    className="group flex items-center justify-between gap-4 text-sm font-semibold text-[#fffaf3]"
-                    target={item.href.startsWith("http") ? "_blank" : undefined}
-                    rel={
-                      item.href.startsWith("http")
-                        ? "noopener noreferrer"
-                        : undefined
-                    }
-                  >
-                    <span>
-                      <span className="block text-[11px] uppercase tracking-[0.12em] text-[#b9aa9a]">
-                        {item.label}
+            {activeSocialLinks.length > 0 ? (
+              <ul className="mt-5 divide-y divide-white/10">
+                {activeSocialLinks.map((item) => (
+                  <li key={item.id} className="py-4">
+                    <a
+                      href={item.href}
+                      className="group flex items-center justify-between gap-4 text-sm font-semibold text-[#fffaf3]"
+                      target={item.href.startsWith("http") ? "_blank" : undefined}
+                      rel={
+                        item.href.startsWith("http")
+                          ? "noopener noreferrer"
+                          : undefined
+                      }
+                    >
+                      <span>
+                        <span className="block text-[11px] uppercase tracking-[0.12em] text-[#b9aa9a]">
+                          {item.label}
+                        </span>
+                        <span className="mt-1 block break-all">{item.displayValue}</span>
                       </span>
-                      <span className="mt-1 block break-all">{item.displayValue}</span>
-                    </span>
-                    {item.id === "email" ? (
-                      <Mail className="size-4 shrink-0 text-[#c8b49f]" aria-hidden="true" />
-                    ) : (
-                      <ArrowUpRight className="size-4 shrink-0 text-[#c8b49f] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-                    )}
-                  </a>
-                </li>
-              ))}
-            </ul>
+                      {item.id === "email" ? (
+                        <Mail className="size-4 shrink-0 text-[#c8b49f]" aria-hidden="true" />
+                      ) : (
+                        <ArrowUpRight className="size-4 shrink-0 text-[#c8b49f] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                      )}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </MotionReveal>
         </div>
 
@@ -119,7 +121,9 @@ export default function ContactPage() {
               </h2>
               <p className="mt-3 text-sm leading-6 text-[#6f655c]">
                 Share as much detail as possible for a more useful initial
-                project review. Fields marked with * are required.
+                project review. This preview form will need email or CRM
+                delivery connected before launch. Fields marked with * are
+                required.
               </p>
             </div>
             <div className="mt-8">

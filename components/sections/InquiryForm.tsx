@@ -109,8 +109,8 @@ export function InquiryForm() {
         </button>
         {showNotice ? (
           <p className="mt-4 border-l-2 border-slate-900 pl-4 text-sm leading-6 text-slate-600">
-            This is currently a front-end form preview. Your inquiry has not
-            been sent. Connect an email or CRM service before launch.
+            Your inquiry has been captured in the preview form. Email or CRM
+            delivery will be connected before launch.
           </p>
         ) : null}
       </div>

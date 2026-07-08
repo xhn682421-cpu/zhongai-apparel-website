@@ -3,7 +3,7 @@ import type { LucideIcon } from "lucide-react";
 import { ArrowUpRight, Building2, Mail, MapPin, MessageSquareText } from "lucide-react";
 import { ZhInquiryForm } from "@/components/zh/ZhInquiryForm";
 import { MotionReveal } from "@/components/ui/MotionReveal";
-import { socialLinks } from "@/data/socialLinks";
+import { activeSocialLinks } from "@/data/socialLinks";
 
 export const metadata: Metadata = {
   title: "联系 Diyuan Apparel 并发送询盘",
@@ -62,30 +62,32 @@ export default function ChineseContactPage() {
               <h2 className="text-xl font-bold">直接联系</h2>
             </div>
             <p className="mt-3 text-sm leading-6 text-[#cfc3b5]">
-              您可以使用询盘表单，也可以通过以下占位联系方式沟通。后续可替换为真实邮箱、WhatsApp 和社媒账号。
+              正式邮箱、WhatsApp 和社媒主页确认后将更新到网站。
             </p>
-            <ul className="mt-5 divide-y divide-white/10">
-              {socialLinks.map((item) => (
-                <li key={item.id} className="py-4">
-                  <a
-                    href={item.href}
-                    className="group flex items-center justify-between gap-4 text-sm font-semibold text-[#fffaf3]"
-                    target={item.href.startsWith("http") ? "_blank" : undefined}
-                    rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                  >
-                    <span>
-                      <span className="block text-[11px] uppercase tracking-[0.12em] text-[#b9aa9a]">{item.label}</span>
-                      <span className="mt-1 block break-all">{item.displayValue}</span>
-                    </span>
-                    {item.id === "email" ? (
-                      <Mail className="size-4 shrink-0 text-[#c8b49f]" aria-hidden="true" />
-                    ) : (
-                      <ArrowUpRight className="size-4 shrink-0 text-[#c8b49f] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-                    )}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            {activeSocialLinks.length > 0 ? (
+              <ul className="mt-5 divide-y divide-white/10">
+                {activeSocialLinks.map((item) => (
+                  <li key={item.id} className="py-4">
+                    <a
+                      href={item.href}
+                      className="group flex items-center justify-between gap-4 text-sm font-semibold text-[#fffaf3]"
+                      target={item.href.startsWith("http") ? "_blank" : undefined}
+                      rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                    >
+                      <span>
+                        <span className="block text-[11px] uppercase tracking-[0.12em] text-[#b9aa9a]">{item.label}</span>
+                        <span className="mt-1 block break-all">{item.displayValue}</span>
+                      </span>
+                      {item.id === "email" ? (
+                        <Mail className="size-4 shrink-0 text-[#c8b49f]" aria-hidden="true" />
+                      ) : (
+                        <ArrowUpRight className="size-4 shrink-0 text-[#c8b49f] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                      )}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </MotionReveal>
         </div>
 
@@ -95,7 +97,7 @@ export default function ChineseContactPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">项目资料</p>
               <h2 className="mt-3 text-2xl font-bold text-[#211c18]">填写您的产品需求</h2>
               <p className="mt-3 text-sm leading-6 text-[#6f655c]">
-                请尽量提供完整信息，带 * 的字段为必填项。本表单仅为前端静态布局，暂未接入邮件发送服务。
+                请尽量提供完整信息，带 * 的字段为必填项。当前表单用于询盘信息预览，正式上线前需接入邮箱或 CRM 后才能真实发送。
               </p>
             </div>
             <div className="mt-8">

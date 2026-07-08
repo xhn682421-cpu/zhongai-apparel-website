@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { socialLinks } from "@/data/socialLinks";
+import { activeSocialLinks } from "@/data/socialLinks";
 
 const englishProducts = [
   ["Seamless Underwear", "/products#seamless-underwear"],
@@ -13,11 +13,11 @@ const englishProducts = [
 ];
 
 const chineseProducts = [
-  ["无缝内裤", "/zh/products#seamless-underwear"],
-  ["女士内裤", "/zh/products#womens-panties"],
-  ["无缝运动服饰", "/zh/products#seamless-activewear"],
+  ["无缝女士内裤", "/zh/products#seamless-underwear"],
   ["运动文胸", "/zh/products#sports-bra"],
-  ["瑜伽服", "/zh/products#yoga-wear"],
+  ["无缝瑜伽服", "/zh/products#yoga-wear"],
+  ["无缝运动上衣", "/zh/products#seamless-tops"],
+  ["运动服饰套装", "/zh/products#activewear-sets"],
 ];
 
 const englishCompany = [
@@ -81,20 +81,28 @@ export function Footer() {
 
         <div>
           <h2 className="text-sm font-semibold text-white">{isChinese ? "联系我们" : "Connect"}</h2>
-          <ul className="mt-4 space-y-3 text-sm">
-            {socialLinks.map((item) => (
-              <li key={item.id}>
-                <a
-                  href={item.href}
-                  className="transition-colors hover:text-white"
-                  target={item.href.startsWith("http") ? "_blank" : undefined}
-                  rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          {activeSocialLinks.length > 0 ? (
+            <ul className="mt-4 space-y-3 text-sm">
+              {activeSocialLinks.map((item) => (
+                <li key={item.id}>
+                  <a
+                    href={item.href}
+                    className="transition-colors hover:text-white"
+                    target={item.href.startsWith("http") ? "_blank" : undefined}
+                    rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="mt-4 text-sm leading-6 text-slate-500">
+              {isChinese
+                ? "正式联系渠道确认后更新。"
+                : "Official contact channels will be updated after confirmation."}
+            </p>
+          )}
         </div>
       </div>
 

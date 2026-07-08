@@ -67,7 +67,7 @@ export function ZhInquiryForm() {
         </button>
         {showNotice ? (
           <p className="mt-4 border-l-2 border-slate-900 pl-4 text-sm leading-6 text-slate-600">
-            当前为前端表单预览，您的询盘尚未发送。正式上线前需要接入邮箱或 CRM 服务。
+            询盘信息已在预览表单中记录。正式上线前需要接入邮箱或 CRM 后才能真实发送。
           </p>
         ) : null}
       </div>
