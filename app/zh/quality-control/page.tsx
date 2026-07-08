@@ -1,49 +1,108 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/layout/PageHero";
-import { PageCTA } from "@/components/sections/PageCTA";
+import Link from "next/link";
+import type { LucideIcon } from "lucide-react";
+import {
+  ArrowUpRight,
+  CheckCircle2,
+  ClipboardCheck,
+  PackageCheck,
+  ScanLine,
+  ShieldCheck,
+  Spool,
+} from "lucide-react";
+import { MotionReveal } from "@/components/ui/MotionReveal";
 
 export const metadata: Metadata = {
   title: "无缝服饰质量控制与 AQL 2.5 OQC",
   description:
-    "了解纱线检验、原白布 100% 检验、染色布 100% 检验、成衣 100% 检验、AQL 2.5 OQC 和验针流程。",
+    "了解纱线检验、材料检测、原白布 100% 检验、染色布 100% 检验、成衣 100% 检验、OQC AQL 2.5 和验针流程。",
   alternates: {
     canonical: "/zh/quality-control",
     languages: { en: "/quality-control", "zh-CN": "/zh/quality-control" },
   },
 };
 
-const checks = [
-  ["纱线检验", "在无缝针织准备和生产设置前核对纱线及材料信息。"],
-  ["材料检查", "根据确认样品和订单要求核对相关材料细节。"],
-  ["原白布 100% 检验", "染色与后整协调前对原白布进行 100% 检验。"],
-  ["染色布 100% 检验", "裁剪、缝制和成衣整理前对染色布进行 100% 检验。"],
-  ["成衣 100% 检验", "对成衣工艺和订单确认细节进行 100% 检验。"],
-  ["OQC AQL 2.5", "订单放行前依据 AQL 2.5 进行出货质量抽检。"],
-  ["验针", "包装和出货准备前进行验针检查。"],
+const checks: Array<{ title: string; description: string; icon: LucideIcon }> = [
+  { title: "纱线检验", description: "在无缝针织准备和生产设置前核对纱线及材料信息。", icon: Spool },
+  { title: "材料检测", description: "根据确认样品和订单要求核对相关材料细节。", icon: ClipboardCheck },
+  { title: "原白布 100% 检验", description: "染色与后整协调前对原白布进行 100% 检验。", icon: CheckCircle2 },
+  { title: "染色布 100% 检验", description: "裁剪、缝制和成衣整理前对染色布进行 100% 检验。", icon: CheckCircle2 },
+  { title: "成衣 100% 检验", description: "对成衣工艺和订单确认细节进行 100% 检验。", icon: ShieldCheck },
+  { title: "OQC AQL 2.5", description: "订单放行前依据 AQL 2.5 进行出货质量控制。", icon: PackageCheck },
+  { title: "验针", description: "包装和出货准备前进行验针检查。", icon: ScanLine },
 ];
 
 export default function ChineseQualityPage() {
   return (
     <>
-      <PageHero eyebrow="检验流程" title="从纱线准备到出货检验的质量控制" description="质量流程覆盖材料、面料、成衣生产、包装准备和最终订单放行的关键检查节点。" primaryHref="/zh/contact" primaryLabel="联系我们" secondaryHref="/zh/factory" secondaryLabel="查看工厂" />
-      <section className="bg-white py-16 sm:py-20">
-        <div className="site-container grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
-          <div><h2 className="text-3xl font-bold text-slate-950 sm:text-4xl">关键生产节点检验</h2><p className="mt-5 text-base leading-7 text-slate-600">检验要求依据确认样品、规格和订单细节执行，买方的专项测试要求应在生产前确认。</p></div>
-          <ol className="border-t border-slate-300">
-            {checks.map(([title, description], index) => (
-              <li key={title} className="grid gap-3 border-b border-slate-300 py-6 sm:grid-cols-[4rem_1fr] sm:gap-6">
-                <span className="text-xs text-slate-500">0{index + 1}</span><div><h3 className="text-lg font-semibold text-slate-950">{title}</h3><p className="mt-2 text-sm leading-6 text-slate-600">{description}</p></div>
-              </li>
+      <section className="overflow-hidden bg-[#211b17] py-16 text-[#f7f1e7] sm:py-20">
+        <div className="site-container grid gap-10 lg:grid-cols-[1fr_0.72fr] lg:items-end lg:gap-16">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#b9aa9a]">检验流程</p>
+            <h1 className="mt-4 max-w-4xl text-4xl font-bold leading-[1.08] sm:text-5xl">
+              从纱线准备到出货检验的质量控制
+            </h1>
+          </MotionReveal>
+          <MotionReveal delay={0.08}>
+            <p className="text-base leading-7 text-[#cfc3b5]">
+              质量流程覆盖材料、面料、成衣生产、包装准备和最终订单放行的关键检查节点，用于支持品牌客户和采购团队的出货确认。
+            </p>
+            <Link href="/zh/factory" className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 border border-[#b9aa9a] px-6 text-sm font-semibold text-[#fffaf3] transition-colors hover:bg-white/10">
+              了解工厂能力
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+            </Link>
+          </MotionReveal>
+        </div>
+      </section>
+
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container grid gap-12 lg:grid-cols-[0.68fr_1.32fr] lg:gap-20">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">关键检查点</p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              嵌入生产流程的质量检验节点
+            </h2>
+            <p className="mt-5 text-base leading-7 text-[#6f655c]">
+              检验要求依据确认样品、规格和订单细节执行。买方如有专项测试或包装标准，应在生产前确认。
+            </p>
+          </MotionReveal>
+          <ol className="relative space-y-4 before:absolute before:left-6 before:top-0 before:hidden before:h-full before:w-px before:bg-[#d8ccbe] sm:before:block">
+            {checks.map(({ title, description, icon: Icon }, index) => (
+              <MotionReveal key={title} delay={index * 0.04}>
+                <li className="relative grid gap-4 border border-[#d8ccbe] bg-[#fffaf3] p-5 shadow-[0_12px_30px_rgba(54,43,34,0.05)] sm:grid-cols-[4rem_1fr]">
+                  <div className="relative z-10 flex size-12 items-center justify-center bg-[#211b17] text-[#fffaf3]">
+                    <Icon className="size-5" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      步骤 {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-2 text-lg font-semibold text-[#211c18]">{title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-[#6c6259]">{description}</p>
+                  </div>
+                </li>
+              </MotionReveal>
             ))}
           </ol>
         </div>
       </section>
-      <section className="border-y border-slate-200 bg-slate-900 py-12 text-white">
-        <div className="site-container grid gap-px bg-slate-700 sm:grid-cols-3">
-          {[["100%", "原白布检验"], ["100%", "染色布与成衣检验"], ["AQL 2.5", "出货质量控制依据"]].map(([value, label]) => <div key={label} className="bg-slate-900 p-6"><p className="text-3xl font-bold">{value}</p><p className="mt-2 text-sm text-slate-300">{label}</p></div>)}
+
+      <section className="bg-[#211b17] py-12 text-[#f7f1e7]">
+        <div className="site-container grid gap-px bg-white/10 sm:grid-cols-3">
+          {[
+            ["100%", "原白布检验"],
+            ["100%", "染色布与成衣检验"],
+            ["AQL 2.5", "出货质量控制依据"],
+          ].map(([value, label], index) => (
+            <MotionReveal key={label} delay={index * 0.06}>
+              <div className="bg-[#211b17] p-6">
+                <p className="text-3xl font-bold text-[#fffaf3]">{value}</p>
+                <p className="mt-2 text-sm leading-6 text-[#cfc3b5]">{label}</p>
+              </div>
+            </MotionReveal>
+          ))}
         </div>
       </section>
-      <PageCTA eyebrow="项目沟通" title="说明您的产品与检验要求" description="请提供目标市场、产品规格、包装标准和买方专项检验要求。" buttonHref="/zh/contact" buttonLabel="联系我们" />
     </>
   );
 }

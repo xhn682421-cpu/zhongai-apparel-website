@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHero } from "@/components/layout/PageHero";
-import { PageCTA } from "@/components/sections/PageCTA";
+import {
+  Activity,
+  ArrowUpRight,
+  HeartPulse,
+  ScanLine,
+  Shirt,
+  StretchHorizontal,
+} from "lucide-react";
+import { MotionReveal } from "@/components/ui/MotionReveal";
 
 export const metadata: Metadata = {
   title: "无缝内裤与运动服饰产品",
   description:
-    "查看 Diyuan Apparel 的无缝内裤、女士内裤、无缝运动服饰、运动文胸和瑜伽服 OEM/ODM 产品范围。",
+    "查看 Diyuan Apparel 的无缝女士内裤、无缝运动文胸、无缝瑜伽服、无缝运动上衣和运动服饰套装 OEM/ODM 产品范围。",
   alternates: {
     canonical: "/zh/products",
     languages: { en: "/products", "zh-CN": "/zh/products" },
@@ -14,48 +21,120 @@ export const metadata: Metadata = {
 };
 
 const products = [
-  { id: "seamless-underwear", name: "无缝内裤", description: "适用于日常舒适、无痕和自有品牌系列的无缝内裤生产。", customization: "纱线、面料成分、颜色、尺码、腰带、Logo、标签和包装", customers: "内衣品牌、进口商、批发商和零售项目" },
-  { id: "womens-panties", name: "女士内裤", description: "支持不同腰型、包覆度、针织结构和市场定位的女士无缝内裤开发。", customization: "款式、针织结构、颜色、尺码、Logo、洗水标和品牌包装", customers: "女士内衣品牌、零售商和经销商" },
-  { id: "seamless-activewear", name: "无缝运动服饰", description: "包括运动上衣、紧身裤和短裤等训练与运动系列产品。", customization: "针织分区、面料配比、颜色、尺码、Logo、标签和系列包装", customers: "运动服饰品牌、采购商和产品开发团队" },
-  { id: "sports-bra", name: "运动文胸", description: "面向健身、瑜伽和配套运动系列的无缝运动文胸开发。", customization: "支撑结构、肩带、胸垫、颜色、尺码、热转印 Logo、洗水标和包装", customers: "健身品牌、瑜伽品牌、运动零售商和批发商" },
-  { id: "yoga-wear", name: "瑜伽服", description: "支持瑜伽文胸、紧身裤、短裤和上衣的单款或套装生产。", customization: "面料手感、针织纹理、颜色、尺码、Logo、标签和品牌包装", customers: "瑜伽服品牌、工作室品牌、零售商和采购团队" },
+  {
+    id: "seamless-underwear",
+    name: "无缝女士内裤",
+    description: "适用于舒适无痕、日常穿着和自有品牌项目的无缝女士内裤开发与生产。",
+    customization: "面料成分、颜色、腰头、尺码、Logo、洗标和品牌包装。",
+    customers: "适合内衣品牌、进口商、批发商和零售项目。",
+    icon: ScanLine,
+  },
+  {
+    id: "sports-bra",
+    name: "无缝运动文胸",
+    description: "面向健身、瑜伽和运动套装项目的无缝运动文胸打样与生产。",
+    customization: "支撑结构、胸垫、肩带、颜色、尺码、热封 Logo 和洗标。",
+    customers: "适合运动品牌、瑜伽品牌、健身品牌和批发客户。",
+    icon: HeartPulse,
+  },
+  {
+    id: "yoga-wear",
+    name: "无缝瑜伽服",
+    description: "支持瑜伽文胸、紧身裤、短裤和上衣作为单款或套装开发。",
+    customization: "面料手感、针织纹理、颜色组合、尺码范围、Logo 和包装。",
+    customers: "适合瑜伽服品牌、工作室品牌、采购团队和零售项目。",
+    icon: Activity,
+  },
+  {
+    id: "seamless-tops",
+    name: "无缝运动上衣",
+    description: "适合训练、瑜伽和日常运动系列的无缝针织上衣产品开发。",
+    customization: "针织结构、版型、颜色、尺码、品牌标识、标签和包装。",
+    customers: "适合运动服饰品牌、产品开发团队和进口商。",
+    icon: Shirt,
+  },
+  {
+    id: "activewear-sets",
+    name: "运动服饰套装",
+    description: "可围绕目标市场开发文胸、上衣、短裤、紧身裤等组合套装。",
+    customization: "系列配色、面料组合、尺码搭配、Logo、吊牌和整套包装。",
+    customers: "适合自有品牌、批发项目、运动零售商和采购团队。",
+    icon: StretchHorizontal,
+  },
 ];
 
 export default function ChineseProductsPage() {
   return (
     <>
-      <PageHero
-        eyebrow="产品范围"
-        title="面向自有品牌项目的无缝服饰生产"
-        description="Diyuan Apparel 为品牌、批发商和采购团队提供无缝内裤与运动服饰的产品开发和大货生产支持。"
-        primaryHref="/zh/contact"
-        primaryLabel="发送询盘"
-        secondaryHref="/zh/oem-odm"
-        secondaryLabel="获取 OEM/ODM 支持"
-      />
-      <section className="bg-white py-16 sm:py-20">
-        <div className="site-container space-y-8">
-          {products.map((product, index) => (
-            <article id={product.id} key={product.id} className="scroll-mt-6 border-t border-slate-300 pt-8">
-              <div className="grid gap-8 lg:grid-cols-[0.55fr_1.45fr] lg:gap-14">
-                <div className="flex aspect-[4/3] items-end bg-slate-100 p-5 text-xs font-semibold text-slate-500" role="img" aria-label={`${product.name}图片占位`}>
-                  0{index + 1} / 产品图片占位
-                </div>
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-950 sm:text-3xl">{product.name}</h2>
-                  <p className="mt-4 text-base leading-7 text-slate-600">{product.description}</p>
-                  <dl className="mt-6 grid gap-5 border-y border-slate-200 py-5 sm:grid-cols-2">
-                    <div><dt className="text-xs font-semibold text-slate-500">可定制项目</dt><dd className="mt-2 text-sm leading-6 text-slate-700">{product.customization}</dd></div>
-                    <div><dt className="text-xs font-semibold text-slate-500">适合客户</dt><dd className="mt-2 text-sm leading-6 text-slate-700">{product.customers}</dd></div>
-                  </dl>
-                  <Link href="/zh/contact" className="mt-6 inline-flex min-h-11 items-center justify-center bg-slate-950 px-5 text-sm font-semibold text-white">发送询盘</Link>
-                </div>
-              </div>
-            </article>
-          ))}
+      <section className="overflow-hidden bg-[#f5efe5] py-16 text-[#211c18] sm:py-20">
+        <div className="site-container grid gap-10 lg:grid-cols-[1fr_0.72fr] lg:items-end lg:gap-16">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              产品范围
+            </p>
+            <h1 className="mt-4 max-w-4xl text-4xl font-bold leading-[1.08] sm:text-5xl">
+              面向自有品牌项目的无缝服饰产品分类
+            </h1>
+          </MotionReveal>
+          <MotionReveal delay={0.08}>
+            <p className="text-base leading-7 text-[#6f655c]">
+              Diyuan Apparel 为品牌、批发商和采购团队提供无缝女士内裤、运动文胸、瑜伽服、运动上衣和套装类产品的开发与大货生产支持。
+            </p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <Link href="/zh/contact" className="inline-flex min-h-12 items-center justify-center gap-2 bg-[#211b17] px-6 text-sm font-semibold text-[#fffaf3] transition-colors hover:bg-[#3b3029]">
+                发送询盘
+                <ArrowUpRight className="size-4" aria-hidden="true" />
+              </Link>
+              <Link href="/zh/oem-odm" className="inline-flex min-h-12 items-center justify-center border border-[#a99887] px-6 text-sm font-semibold text-[#2a231e] transition-colors hover:bg-[#e8ddcf]">
+                获取 OEM/ODM 方案
+              </Link>
+            </div>
+          </MotionReveal>
         </div>
       </section>
-      <PageCTA eyebrow="项目沟通" title="与我们讨论您的产品需求" description="请提供参考款式、规格、预计数量和定制要求，以便进行初步生产评估。" buttonHref="/zh/contact" buttonLabel="发送询盘" />
+
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {products.map((product, index) => {
+              const Icon = product.icon;
+              return (
+                <MotionReveal key={product.id} delay={index * 0.05}>
+                  <article id={product.id} className="group flex min-h-[31rem] scroll-mt-28 flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(54,43,34,0.1)]">
+                    <div className="flex aspect-[4/3] flex-col justify-between bg-[#e6dbce] p-5" role="img" aria-label={`${product.name}图片占位`}>
+                      <span className="text-xs font-semibold text-[#77695d]">
+                        产品 / {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <Icon className="size-10 text-[#302720]" strokeWidth={1.5} aria-hidden="true" />
+                    </div>
+                    <div className="flex flex-1 flex-col p-5">
+                      <h2 className="text-xl font-semibold text-[#211c18]">{product.name}</h2>
+                      <p className="mt-3 text-sm leading-6 text-[#6c6259]">{product.description}</p>
+                      <div className="mt-5 space-y-4 border-t border-[#ddd2c6] pt-4">
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">适合客户</p>
+                          <p className="mt-1 text-xs leading-5 text-[#776b60]">{product.customers}</p>
+                        </div>
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">可定制项目</p>
+                          <p className="mt-1 text-xs leading-5 text-[#776b60]">{product.customization}</p>
+                        </div>
+                      </div>
+                      <div className="mt-auto flex flex-wrap gap-4 pt-6 text-sm font-semibold text-[#302720]">
+                        <Link href={`/zh/contact?product=${encodeURIComponent(product.name)}`} className="inline-flex items-center gap-2">
+                          发送询盘
+                          <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                        </Link>
+                        <Link href={`#${product.id}`} className="text-[#75685d]">查看详情</Link>
+                      </div>
+                    </div>
+                  </article>
+                </MotionReveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
     </>
   );
 }

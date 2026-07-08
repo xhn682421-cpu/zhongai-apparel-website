@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import type { LucideIcon } from "lucide-react";
+import { ArrowUpRight, Building2, Mail, MapPin, MessageSquareText } from "lucide-react";
 import { ZhInquiryForm } from "@/components/zh/ZhInquiryForm";
+import { MotionReveal } from "@/components/ui/MotionReveal";
 import { socialLinks } from "@/data/socialLinks";
 
 export const metadata: Metadata = {
@@ -12,36 +15,94 @@ export const metadata: Metadata = {
   },
 };
 
+const companyDetails: Array<{
+  label: string;
+  value: string;
+  icon: LucideIcon;
+}> = [
+  { label: "品牌名称", value: "Diyuan Apparel", icon: Building2 },
+  { label: "公司主体", value: "义乌市钟爱服饰有限公司 / Yiwu Love Clothing Co., Ltd.", icon: Building2 },
+  { label: "所在地", value: "中国浙江省义乌市", icon: MapPin },
+];
+
 export default function ChineseContactPage() {
   return (
-    <section className="bg-white py-16 sm:py-20">
-      <div className="site-container grid gap-12 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
+    <section className="bg-[#f5efe5] py-16 text-[#211c18] sm:py-20">
+      <div className="site-container grid gap-12 lg:grid-cols-[0.76fr_1.24fr] lg:gap-16">
         <div>
-          <p className="text-sm font-semibold text-slate-600">联系 Diyuan Apparel</p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight text-slate-950 sm:text-5xl">发送您的无缝服饰项目询盘</h1>
-          <p className="mt-6 text-base leading-7 text-slate-600">请说明产品类型、目标市场、预计数量和定制要求，我们将协助评估 OEM/ODM 开发与生产需求。</p>
-          <dl className="mt-10 border-t border-slate-300 text-sm">
-            <div className="border-b border-slate-300 py-5"><dt className="font-semibold text-slate-950">品牌名称</dt><dd className="mt-2 text-slate-600">Diyuan Apparel</dd></div>
-            <div className="border-b border-slate-300 py-5"><dt className="font-semibold text-slate-950">公司主体</dt><dd className="mt-2 text-slate-600">义乌市钟爱服饰有限公司</dd></div>
-            <div className="border-b border-slate-300 py-5"><dt className="font-semibold text-slate-950">所在地</dt><dd className="mt-2 text-slate-600">中国浙江省义乌市</dd></div>
-          </dl>
-          <div className="mt-10">
-            <h2 className="text-xl font-bold text-slate-950">直接联系</h2>
-            <ul className="mt-5 border-t border-slate-300">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">联系 Diyuan Apparel</p>
+            <h1 className="mt-4 text-4xl font-bold leading-[1.08] sm:text-5xl">
+              发送您的无缝服饰项目询盘
+            </h1>
+            <p className="mt-6 text-base leading-7 text-[#6f655c]">
+              请说明产品类型、目标市场、预计数量和定制要求，我们将协助评估 OEM/ODM 开发、打样、生产和出货质检需求。
+            </p>
+          </MotionReveal>
+
+          <div className="mt-10 grid gap-4">
+            {companyDetails.map(({ label, value, icon: Icon }, index) => (
+              <MotionReveal key={label} delay={index * 0.05}>
+                <div className="border border-[#d8ccbe] bg-[#fffaf3] p-5 shadow-[0_12px_30px_rgba(54,43,34,0.05)]">
+                  <div className="flex items-start gap-4">
+                    <Icon className="mt-1 size-5 shrink-0 text-[#302720]" aria-hidden="true" />
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">{label}</p>
+                      <p className="mt-2 text-sm font-semibold leading-6 text-[#211c18]">{value}</p>
+                    </div>
+                  </div>
+                </div>
+              </MotionReveal>
+            ))}
+          </div>
+
+          <MotionReveal delay={0.16} className="mt-10 bg-[#211b17] p-6 text-[#f7f1e7]">
+            <div className="flex items-center gap-3">
+              <MessageSquareText className="size-5 text-[#c8b49f]" aria-hidden="true" />
+              <h2 className="text-xl font-bold">直接联系</h2>
+            </div>
+            <p className="mt-3 text-sm leading-6 text-[#cfc3b5]">
+              您可以使用询盘表单，也可以通过以下占位联系方式沟通。后续可替换为真实邮箱、WhatsApp 和社媒账号。
+            </p>
+            <ul className="mt-5 divide-y divide-white/10">
               {socialLinks.map((item) => (
-                <li key={item.id} className="grid gap-1 border-b border-slate-300 py-4 sm:grid-cols-[6rem_1fr]">
-                  <span className="text-xs font-semibold text-slate-500">{item.label}</span>
-                  <a href={item.href} className="w-fit break-all text-sm font-semibold text-slate-950 underline underline-offset-4" target={item.href.startsWith("http") ? "_blank" : undefined} rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}>{item.displayValue}</a>
+                <li key={item.id} className="py-4">
+                  <a
+                    href={item.href}
+                    className="group flex items-center justify-between gap-4 text-sm font-semibold text-[#fffaf3]"
+                    target={item.href.startsWith("http") ? "_blank" : undefined}
+                    rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                  >
+                    <span>
+                      <span className="block text-[11px] uppercase tracking-[0.12em] text-[#b9aa9a]">{item.label}</span>
+                      <span className="mt-1 block break-all">{item.displayValue}</span>
+                    </span>
+                    {item.id === "email" ? (
+                      <Mail className="size-4 shrink-0 text-[#c8b49f]" aria-hidden="true" />
+                    ) : (
+                      <ArrowUpRight className="size-4 shrink-0 text-[#c8b49f] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                    )}
+                  </a>
                 </li>
               ))}
             </ul>
+          </MotionReveal>
+        </div>
+
+        <MotionReveal delay={0.08}>
+          <div className="border border-[#d8ccbe] bg-[#fffaf3] p-6 shadow-[0_18px_45px_rgba(54,43,34,0.08)] sm:p-8">
+            <div className="border-b border-[#ddd2c6] pb-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">项目资料</p>
+              <h2 className="mt-3 text-2xl font-bold text-[#211c18]">填写您的产品需求</h2>
+              <p className="mt-3 text-sm leading-6 text-[#6f655c]">
+                请尽量提供完整信息，带 * 的字段为必填项。本表单仅为前端静态布局，暂未接入邮件发送服务。
+              </p>
+            </div>
+            <div className="mt-8">
+              <ZhInquiryForm />
+            </div>
           </div>
-        </div>
-        <div className="border-t-4 border-slate-950 bg-slate-50 p-6 sm:p-8">
-          <h2 className="text-2xl font-bold text-slate-950">项目资料</h2>
-          <p className="mt-3 text-sm leading-6 text-slate-600">请尽量提供完整信息，带 * 的字段为必填项。</p>
-          <div className="mt-8"><ZhInquiryForm /></div>
-        </div>
+        </MotionReveal>
       </div>
     </section>
   );
