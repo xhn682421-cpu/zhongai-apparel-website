@@ -11,6 +11,7 @@ const productCategories = [
     name: "Seamless Underwear",
     description:
       "Comfort-led seamless panties for no-show, everyday, and private label underwear programs.",
+    styles: "No-show panties, briefs, mid-rise, high-rise, bonded edge options.",
     customers: "Suitable for underwear brands, retailers, importers, and wholesalers.",
     customization: "Fabric, color, waistband, logo, wash label, and packaging options.",
     href: "/products#seamless-underwear",
@@ -21,6 +22,7 @@ const productCategories = [
     name: "Yoga Wear",
     description:
       "Seamless bras, leggings, shorts, and tops developed as individual styles or coordinated sets.",
+    styles: "Yoga bras, leggings, shorts, crop tops, long sleeves, and sets.",
     customers: "Suitable for yoga labels, studio lines, and activewear sourcing teams.",
     customization: "Fabric handfeel, colorways, size range, logo placement, and packing.",
     href: "/products#yoga-wear",
@@ -31,6 +33,7 @@ const productCategories = [
     name: "Sports Bras",
     description:
       "Custom seamless sports bras with options for structure, pads, straps, color, and branding.",
+    styles: "Light to medium support bras, removable pads, racerback, longline fits.",
     customers: "Suitable for fitness brands, sports retailers, and private label programs.",
     customization: "Support for pads, straps, support level, logo, label, and packaging.",
     href: "/products#sports-bra",
@@ -41,6 +44,7 @@ const productCategories = [
     name: "Activewear",
     description:
       "Seamless training collections including performance tops, leggings, shorts, and matching sets.",
+    styles: "Training tops, leggings, biker shorts, seamless sets, and knit tops.",
     customers: "Suitable for sportswear buyers, product developers, and wholesalers.",
     customization: "Fabric structure, color, size grading, logo, care label, and packing.",
     href: "/products#seamless-activewear",
@@ -80,7 +84,7 @@ export function ProductCategories() {
             return (
               <MotionReveal key={category.name} delay={index * 0.06}>
                 <motion.article
-                  className="group flex min-h-[33rem] flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)]"
+                  className="group flex min-h-[37rem] flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)]"
                   whileHover={reduceMotion ? undefined : { y: -7 }}
                   transition={{ duration: 0.25, ease: "easeOut" }}
                 >
@@ -101,7 +105,15 @@ export function ProductCategories() {
                     <div className="mt-5 space-y-4 border-t border-[#ddd2c6] pt-4">
                       <div>
                         <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
-                          Buyer fit
+                          Common Styles
+                        </p>
+                        <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                          {category.styles}
+                        </p>
+                      </div>
+                      <div>
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                          Suitable Buyers
                         </p>
                         <p className="mt-1 text-xs leading-5 text-[#776b60]">
                           {category.customers}
@@ -116,6 +128,10 @@ export function ProductCategories() {
                         </p>
                       </div>
                     </div>
+                    <p className="mt-5 border-t border-[#ddd2c6] pt-4 text-xs leading-5 text-[#7b7066]">
+                      MOQ is reviewed by product type, color, size range, and
+                      customization requirements.
+                    </p>
                     <Link
                       href={category.href}
                       className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-[#302720]"

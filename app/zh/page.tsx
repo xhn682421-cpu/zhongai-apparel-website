@@ -52,20 +52,20 @@ export default function ChineseHomePage() {
   return (
     <>
       <section className="overflow-hidden bg-[#f5efe5] text-[#211c18]">
-        <div className="site-container grid gap-12 py-14 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-14 lg:py-20">
+        <div className="site-container grid gap-9 py-10 lg:grid-cols-[0.94fr_1.06fr] lg:items-center lg:gap-12 lg:py-14">
           <MotionReveal>
             <div className="inline-flex items-center gap-2 border border-[#c9baaa] bg-[#fffaf1] px-3 py-2 text-xs font-semibold uppercase text-[#66584c]">
               <Factory className="size-4" aria-hidden="true" />
               钟爱服饰 Zhongai Apparel · 义乌无缝 OEM/ODM 工厂
             </div>
-            <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-[1.08] text-[#1c1815] sm:text-5xl">
+            <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.08] text-[#1c1815] sm:text-5xl">
               义乌无缝内裤与运动服饰 OEM/ODM 制造商
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-[#665d55]">
+            <p className="mt-5 max-w-2xl text-base leading-7 text-[#665d55] sm:text-lg sm:leading-8">
               钟爱服饰 Zhongai Apparel 是一家位于义乌的无缝内裤与运动服饰 OEM/ODM 工厂，以 70 台数字圆形无缝针织机为基础，为品牌客户和采购团队提供打样开发、定制和大货生产支持。
             </p>
-            <div className="mt-6 flex flex-wrap gap-2">
-              {["70 台数字圆形无缝针织机", "OEM/ODM 定制", "AQL 2.5 出货质检", "工厂车间与展示室"].map((item) => (
+            <div className="mt-5 flex flex-wrap gap-2">
+              {["70 台数字圆形无缝针织机", "OEM/ODM 定制", "AQL 2.5 出货质检", "无缝内裤 / 瑜伽服 / 运动文胸 / 运动服饰"].map((item) => (
                 <span key={item} className="border border-[#d4c7b9] bg-[#fffaf3] px-3 py-1.5 text-xs font-semibold text-[#5f5349]">
                   {item}
                 </span>
@@ -80,10 +80,13 @@ export default function ChineseHomePage() {
                 查看产品分类
               </Link>
             </div>
+            <p className="mt-5 max-w-xl border-l-2 border-[#2c241f] pl-4 text-sm font-medium leading-6 text-[#675a4e]">
+              请发送参考款、目标数量、面料方向、尺码范围和 Logo/包装需求，我们会根据产品和定制要求评估打样与大货方案。
+            </p>
           </MotionReveal>
 
-          <MotionReveal delay={0.08} className="relative min-h-[620px] sm:min-h-[560px] lg:min-h-[620px]">
-            <div className="absolute left-0 top-0 h-[64%] w-full border border-[#bcae9f] bg-[#d8cbbb] p-4 shadow-[0_24px_55px_rgba(52,42,34,0.14)] sm:w-[76%]">
+          <MotionReveal delay={0.08} className="relative min-h-[520px] sm:min-h-[520px] lg:min-h-[560px]">
+            <div className="absolute left-0 top-0 h-[66%] w-full border border-[#bcae9f] bg-[#d8cbbb] p-4 shadow-[0_24px_55px_rgba(52,42,34,0.14)] sm:w-[77%]">
               <div className="flex h-full flex-col justify-between border border-[#aa9a89] bg-[linear-gradient(135deg,rgba(255,250,243,0.22),rgba(52,42,34,0.1))] p-5">
                 <div className="flex items-start justify-between gap-4">
                   <Factory className="size-7 text-[#4f4238]" aria-hidden="true" />
@@ -94,7 +97,7 @@ export default function ChineseHomePage() {
                 <div>
                   <p className="text-2xl font-semibold">工厂车间照片位</p>
                   <p className="mt-2 max-w-xs text-sm leading-6 text-[#716357]">
-                    用于展示真实工厂车间、生产环境或整体样貌。
+                    用于展示真实工厂入口、车间环境、无缝针织生产区域或整体样貌。
                   </p>
                 </div>
               </div>
@@ -113,7 +116,7 @@ export default function ChineseHomePage() {
                 <Images className="size-5 text-[#594b40]" aria-hidden="true" />
                 <div>
                   <p className="font-semibold">展示室样品</p>
-                  <p className="mt-2 text-xs leading-5 text-[#74675b]">女士内裤与运动服饰展示室照片位</p>
+                  <p className="mt-2 text-xs leading-5 text-[#74675b]">女士内裤、运动文胸、瑜伽服和运动服饰样品照片位</p>
                 </div>
               </div>
             </div>

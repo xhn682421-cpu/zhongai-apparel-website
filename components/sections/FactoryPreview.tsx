@@ -1,13 +1,13 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { Cog, Factory, Images, ScanLine } from "lucide-react";
+import { Cog, Factory, Images, ScanLine, Scissors, Tags } from "lucide-react";
 import { MotionReveal } from "@/components/ui/MotionReveal";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
 const previewItems = [
   {
-    title: "Factory exterior",
+    title: "Factory exterior / entrance",
     note: "Use a real exterior or entrance photo to establish the Yiwu factory presence.",
     icon: Factory,
     className: "min-h-96 lg:col-span-7 lg:row-span-2",
@@ -23,20 +23,36 @@ const previewItems = [
     label: "70-machine capability",
   },
   {
-    title: "Underwear showroom",
-    note: "Use real underwear showroom or sample display photography.",
-    icon: Images,
+    title: "Cutting and sewing",
+    note: "Show garment preparation, cutting, sewing, and finishing support.",
+    icon: Scissors,
     className: "min-h-60 lg:col-span-3",
     tone: "bg-[#302720] text-[#f7f1e7]",
-    label: "Panties sample display",
+    label: "Garment processing",
   },
   {
-    title: "Sportswear showroom",
-    note: "Use sports bra, yoga wear, activewear, and seamless knit top samples.",
-    icon: ScanLine,
+    title: "Logo / wash label support",
+    note: "Use heat transfer logo, wash label, and private label detail photos.",
+    icon: Tags,
     className: "min-h-60 lg:col-span-2",
     tone: "bg-[#b9a58f] text-[#211c18]",
-    label: "Activewear samples",
+    label: "Branding details",
+  },
+  {
+    title: "Needle detection",
+    note: "Add final inspection and needle detection area photography.",
+    icon: ScanLine,
+    className: "min-h-52 lg:col-span-5",
+    tone: "bg-[#eee4d7] text-[#211c18]",
+    label: "Final check",
+  },
+  {
+    title: "Underwear & sportswear showrooms",
+    note: "Use real sample display photos for panties, sports bras, yoga wear, and activewear.",
+    icon: Images,
+    className: "min-h-52 lg:col-span-7",
+    tone: "bg-[#4b3c32] text-[#f7f1e7]",
+    label: "Sample review",
   },
 ];
 
@@ -55,7 +71,13 @@ export function FactoryPreview() {
           />
         </MotionReveal>
 
-        <div className="mt-12 grid gap-4 lg:grid-cols-12 lg:grid-rows-2">
+        <MotionReveal delay={0.06} className="mt-8 max-w-3xl border-l-2 border-[#c7ae96] pl-5 text-sm leading-7 text-[#d8cabe]">
+          This setup helps buyers review sampling, production, inspection, and
+          private label details in one factory workflow before moving into bulk
+          order planning.
+        </MotionReveal>
+
+        <div className="mt-12 grid gap-4 lg:grid-cols-12">
           {previewItems.map((item, index) => {
             const Icon = item.icon;
             return (

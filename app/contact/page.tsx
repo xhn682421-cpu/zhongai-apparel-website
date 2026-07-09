@@ -29,6 +29,13 @@ const companyDetails: Array<{
   { label: "Location", value: "Yiwu, Zhejiang, China", icon: MapPin },
 ];
 
+const inquiryChecklist = [
+  "Product category and reference photo or tech pack",
+  "Target quantity, size range, and target market",
+  "Fabric direction, color plan, logo, label, and packaging needs",
+  "Sample development, MOQ review, and expected bulk order timing",
+];
+
 export default function ContactPage() {
   return (
     <section className="bg-[#f5efe5] py-16 text-[#211c18] sm:py-20">
@@ -42,9 +49,10 @@ export default function ContactPage() {
               Send your seamless apparel inquiry
             </h1>
             <p className="mt-6 text-base leading-7 text-[#6f655c]">
-              Tell us about your product category, target market, quantity, and
-              customization requirements. Our team can review your project for
-              OEM/ODM development and production support.
+              Tell us about your product category, reference style, target
+              market, quantity, size range, fabric direction, and customization
+              requirements. Our team can review your project for OEM/ODM
+              development and production support.
             </p>
           </MotionReveal>
 
@@ -67,6 +75,20 @@ export default function ContactPage() {
               </MotionReveal>
             ))}
           </div>
+
+          <MotionReveal delay={0.12} className="mt-10 border border-[#d8ccbe] bg-[#e8ddcf] p-6">
+            <h2 className="text-xl font-bold text-[#211c18]">
+              What to include in your inquiry
+            </h2>
+            <ul className="mt-4 space-y-3">
+              {inquiryChecklist.map((item) => (
+                <li key={item} className="flex gap-3 text-sm leading-6 text-[#6c6259]">
+                  <span className="mt-2 size-1.5 shrink-0 bg-[#2c241f]" aria-hidden="true" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </MotionReveal>
 
           <MotionReveal delay={0.16} className="mt-10 bg-[#211b17] p-6 text-[#f7f1e7]">
             <div className="flex items-center gap-3">
@@ -121,9 +143,11 @@ export default function ContactPage() {
               </h2>
               <p className="mt-3 text-sm leading-6 text-[#6f655c]">
                 Share as much detail as possible for a more useful initial
-                project review. This preview form will need email or CRM
-                delivery connected before launch. Fields marked with * are
-                required.
+                project review. Product references, target quantity, size range,
+                logo / label / packaging needs, and target market help us review
+                sample, MOQ, and bulk production direction. This preview form
+                will need email or CRM delivery connected before launch. Fields
+                marked with * are required.
               </p>
             </div>
             <div className="mt-8">

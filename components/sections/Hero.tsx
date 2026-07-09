@@ -41,27 +41,28 @@ export function Hero() {
 
   return (
     <section className="overflow-hidden bg-[#f5efe5] text-[#201b17]">
-      <div className="site-container grid gap-12 py-14 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-14 lg:py-20">
+      <div className="site-container grid gap-9 py-10 lg:grid-cols-[0.94fr_1.06fr] lg:items-center lg:gap-12 lg:py-14">
         <MotionReveal className="relative z-10">
           <div className="inline-flex items-center gap-2 border border-[#c9baaa] bg-[#fffaf1] px-3 py-2 text-xs font-semibold uppercase text-[#66584c]">
             <Factory className="size-4" aria-hidden="true" />
             Zhongai Apparel · Yiwu seamless OEM/ODM factory
           </div>
-          <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-[1.06] text-[#1c1815] sm:text-5xl lg:text-[3.65rem]">
+          <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.06] text-[#1c1815] sm:text-5xl lg:text-[3.45rem]">
             Seamless underwear and sportswear manufacturing for private label brands
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-[#665d55]">
+          <p className="mt-5 max-w-2xl text-base leading-7 text-[#665d55] sm:text-lg sm:leading-8">
             Zhongai Apparel is a Yiwu-based seamless underwear and sportswear
             OEM/ODM manufacturer. We support private label seamless underwear,
-            activewear, sports bras, and yoga wear with 70 digital seamless
-            knitting machines and AQL 2.5 outgoing quality control.
+            activewear, sports bras, and yoga wear with 70 digital circular
+            seamless knitting machines and AQL 2.5 outgoing quality control.
           </p>
-          <div className="mt-6 flex flex-wrap gap-2">
+          <div className="mt-5 flex flex-wrap gap-2">
             {[
-              "70 digital seamless knitting machines",
+              "70 digital circular seamless knitting machines",
               "AQL 2.5 outgoing QC",
+              "Yiwu factory",
               "OEM/ODM support",
-              "Seamless underwear & sportswear",
+              "Underwear · yoga wear · sports bras · activewear",
             ].map((item) => (
               <span
                 key={item}
@@ -86,32 +87,33 @@ export function Hero() {
               View Products
             </Link>
           </div>
-          <p className="mt-6 text-sm leading-6 text-[#7b7066]">
-            MOQ, sample timing, and bulk lead time are reviewed according to the
-            product and customization requirements.
+          <p className="mt-5 max-w-xl border-l-2 border-[#2c241f] pl-4 text-sm font-medium leading-6 text-[#675a4e]">
+            Send us your reference style, target quantity, fabric direction, and
+            branding needs. MOQ, sample timing, and bulk lead time are reviewed
+            by product and customization requirements.
           </p>
         </MotionReveal>
 
-        <MotionReveal delay={0.08} className="relative min-h-[620px] sm:min-h-[560px] lg:min-h-[620px]">
-          <div className="absolute left-0 top-0 h-[64%] w-full border border-[#bcae9f] bg-[#d8cbbb] p-4 shadow-[0_24px_55px_rgba(52,42,34,0.14)] sm:w-[76%]">
+        <MotionReveal delay={0.08} className="relative min-h-[520px] sm:min-h-[520px] lg:min-h-[560px]">
+          <div className="absolute left-0 top-0 h-[66%] w-full border border-[#bcae9f] bg-[#d8cbbb] p-4 shadow-[0_24px_55px_rgba(52,42,34,0.14)] sm:w-[77%]">
             <div className="flex h-full flex-col justify-between border border-[#aa9a89] bg-[linear-gradient(135deg,rgba(255,250,243,0.22),rgba(52,42,34,0.1))] p-5">
               <div className="flex items-start justify-between gap-4">
                 <Factory className="size-7 text-[#4f4238]" aria-hidden="true" />
                 <span className="max-w-[9.5rem] border border-[#b4a493] bg-[#f5efe5]/80 px-3 py-2 text-right text-[11px] font-semibold uppercase leading-4 text-[#625548]">
-                  Real factory visuals to be supplied
+                  Real factory visual to be supplied
                 </span>
               </div>
               <div>
                 <p className="text-2xl font-semibold">Factory workshop photo</p>
                 <p className="mt-2 max-w-xs text-sm leading-6 text-[#716357]">
-                  Main production-floor image showing the real workshop
-                  environment.
+                  Main production-floor image for factory exterior, workshop
+                  entrance, or seamless production area.
                 </p>
               </div>
             </div>
-            <div className="mt-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#76695c]">
+            <div className="mt-3 flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#76695c]">
               <span className="h-px w-8 bg-[#a99887]" aria-hidden="true" />
-              Future real factory photo
+              Factory exterior / entrance / workshop
             </div>
           </div>
 
@@ -125,7 +127,7 @@ export function Hero() {
               <div>
                 <p className="font-semibold">Seamless knitting machines</p>
                 <p className="mt-2 text-xs leading-5 text-[#cfc1b4]">
-                  70 digital seamless knitting machines
+                  70 digital circular seamless knitting machines
                 </p>
               </div>
             </div>
@@ -141,14 +143,15 @@ export function Hero() {
               <div>
                 <p className="font-semibold">Showroom samples</p>
                 <p className="mt-2 text-xs leading-5 text-[#74675b]">
-                  Underwear and sportswear display photo
+                  Underwear, sports bra, yoga wear, and activewear samples
                 </p>
               </div>
             </div>
           </motion.div>
 
-          <div className="absolute bottom-[7%] left-0 hidden max-w-[10.5rem] border-l-2 border-[#2c241f] pl-4 text-xs font-semibold uppercase leading-5 text-[#675a4e] sm:block">
-            OEM/ODM production setup for seamless underwear and sportswear.
+          <div className="absolute bottom-[6%] left-0 hidden max-w-[12rem] border-l-2 border-[#2c241f] pl-4 text-xs font-semibold uppercase leading-5 text-[#675a4e] sm:block">
+            Sampling, production, inspection, and private label review in one
+            factory workflow.
           </div>
         </MotionReveal>
       </div>

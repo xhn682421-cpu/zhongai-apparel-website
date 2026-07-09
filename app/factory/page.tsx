@@ -74,10 +74,37 @@ const facilities = [
   },
 ];
 
+const evidencePoints = [
+  {
+    label: "Seamless knitting",
+    value: "70 digital circular seamless knitting machines",
+    detail:
+      "Supports seamless underwear, panties, sports bras, yoga wear, and activewear development.",
+  },
+  {
+    label: "Garment processing",
+    value: "Cutting, sewing, finishing, and packing preparation",
+    detail:
+      "Helps complete styles that require garment construction beyond the seamless knitted body.",
+  },
+  {
+    label: "Private label support",
+    value: "Heat transfer logo and wash label support",
+    detail:
+      "Useful for brand programs that need logo placement, care labels, and packaging confirmation.",
+  },
+  {
+    label: "Review areas",
+    value: "Underwear showroom and sportswear showroom",
+    detail:
+      "Supports buyer review of sample directions, fabric handfeel, structures, and category planning.",
+  },
+];
+
 const photoPlaceholders = [
   {
-    title: "Factory exterior",
-    note: "Use a real exterior or entrance photo.",
+    title: "Factory exterior / entrance",
+    note: "Use a real exterior or entrance photo to show the Yiwu factory presence.",
     className: "min-h-96 lg:col-span-7 lg:row-span-2",
     tone: "bg-[#d5c8b7] text-[#211c18]",
   },
@@ -86,6 +113,18 @@ const photoPlaceholders = [
     note: "Replace with digital circular seamless knitting machine photos.",
     className: "min-h-60 lg:col-span-5",
     tone: "bg-[#f0e7da] text-[#211c18]",
+  },
+  {
+    title: "Cutting and sewing",
+    note: "Use real cutting, sewing, or garment finishing workflow photos.",
+    className: "min-h-60 lg:col-span-3",
+    tone: "bg-[#302720] text-[#f7f1e7]",
+  },
+  {
+    title: "Logo / wash label support",
+    note: "Use heat transfer logo, wash label, or private label detail photos.",
+    className: "min-h-60 lg:col-span-2",
+    tone: "bg-[#b9a58f] text-[#211c18]",
   },
   {
     title: "Underwear showroom",
@@ -117,9 +156,9 @@ export default function FactoryPage() {
           <MotionReveal delay={0.08}>
             <p className="text-base leading-7 text-[#cfc3b5]">
               Zhongai Apparel is a Yiwu-based seamless underwear and sportswear
-              OEM/ODM manufacturer, combining digital seamless knitting with
-              garment processing, branding support, inspection, laboratory
-              support, and OEM/ODM coordination.
+              OEM/ODM manufacturer, combining digital circular seamless
+              knitting with garment processing, branding support, inspection,
+              laboratory support, and OEM/ODM coordination.
             </p>
             <Link
               href="/quality-control"
@@ -145,6 +184,24 @@ export default function FactoryPage() {
               partners based on order requirements.
             </p>
           </MotionReveal>
+
+          <div className="mt-10 grid gap-4 lg:grid-cols-4">
+            {evidencePoints.map((point, index) => (
+              <MotionReveal key={point.label} delay={index * 0.04}>
+                <article className="border border-[#bdae9d] bg-[#e8ddcf] p-5">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#817163]">
+                    {point.label}
+                  </p>
+                  <h3 className="mt-3 text-lg font-semibold leading-6 text-[#211c18]">
+                    {point.value}
+                  </h3>
+                  <p className="mt-3 text-sm leading-6 text-[#6c6259]">
+                    {point.detail}
+                  </p>
+                </article>
+              </MotionReveal>
+            ))}
+          </div>
 
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {facilities.map((facility, index) => {

@@ -3,9 +3,10 @@ import { ArrowUpRight, Check, MessageSquareText } from "lucide-react";
 import { MotionReveal } from "@/components/ui/MotionReveal";
 
 const projectSupport = [
-  "OEM/ODM development support",
-  "Fabric, color, logo, label, and packaging customization",
-  "Private label and wholesale order review",
+  "Product category, reference photo, or tech pack",
+  "Target quantity, size range, and target market",
+  "Fabric, color, logo, label, and packaging needs",
+  "MOQ, sample, and bulk production review by project details",
 ];
 
 export function ContactCTA() {
@@ -24,8 +25,14 @@ export function ContactCTA() {
               Bring your next seamless apparel project to the factory floor
             </h2>
             <p className="mt-6 max-w-2xl text-base leading-7 text-[#cfc3b5]">
-              Tell us your product idea, target market, fabric preference,
-              quantity, and customization needs for an initial OEM/ODM review.
+              Tell us the product category, reference photo or tech pack,
+              target quantity, size range, logo / label / packaging needs, and
+              target market for an initial OEM/ODM review.
+            </p>
+            <p className="mt-4 max-w-2xl text-sm leading-6 text-[#a99b8d]">
+              Contact channels will be updated after official sales channels
+              are confirmed. The inquiry form remains a preview form until
+              email or CRM delivery is connected.
             </p>
           </div>
           <div>

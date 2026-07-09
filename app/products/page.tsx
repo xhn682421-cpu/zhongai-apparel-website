@@ -23,52 +23,73 @@ export const metadata: Metadata = {
 const products = [
   {
     id: "seamless-underwear",
-    name: "Seamless Underwear",
+    secondaryId: "womens-panties",
+    name: "Seamless Panties / No-show Underwear",
     description:
-      "Comfort-led seamless underwear for no-show, everyday, and private label programs.",
+      "Comfort-led seamless panties for no-show, everyday, and private label underwear programs.",
+    application:
+      "Everyday underwear, invisible underwear ranges, retail basics, and private label panty programs.",
+    commonStyles:
+      "Briefs, hipsters, mid-rise, high-rise, bonded edge, laser-cut look, and soft waistband options.",
     customization:
       "Fabric composition, color, waistband, logo, wash label, and packaging.",
     customers: "Underwear brands, retailers, importers, and wholesalers.",
     icon: ScanLine,
   },
   {
-    id: "yoga-wear",
-    name: "Yoga Wear",
-    description:
-      "Seamless yoga bras, leggings, shorts, and tops developed as individual styles or matching sets.",
-    customization:
-      "Fabric handfeel, knit texture, colorways, size range, logo, and packing.",
-    customers: "Yoga labels, studio lines, activewear buyers, and sourcing teams.",
-    icon: Activity,
-  },
-  {
     id: "sports-bra",
     name: "Sports Bras",
     description:
       "Seamless sports bra development for private label fitness and coordinated activewear ranges.",
+    application:
+      "Fitness collections, yoga studio programs, sports retail capsules, and activewear sets.",
+    commonStyles:
+      "Light to medium support bras, removable pads, racerback, longline, crop bra, and strappy designs.",
     customization:
       "Support structure, pads, straps, color, size, heat transfer logo, and labels.",
     customers: "Fitness brands, sports retailers, yoga brands, and wholesalers.",
     icon: HeartPulse,
   },
   {
+    id: "yoga-wear",
+    name: "Yoga Tops / Leggings / Shorts",
+    description:
+      "Seamless yoga bras, leggings, shorts, and tops developed as individual styles or matching sets.",
+    application:
+      "Yoga wear programs, studio retail lines, training collections, and seasonal activewear launches.",
+    commonStyles:
+      "Yoga tops, leggings, biker shorts, crop tanks, long sleeves, and matching set directions.",
+    customization:
+      "Fabric handfeel, knit texture, colorways, size range, logo, and packing.",
+    customers: "Yoga labels, studio lines, activewear buyers, and sourcing teams.",
+    icon: Activity,
+  },
+  {
     id: "seamless-activewear",
-    name: "Activewear",
+    name: "Seamless Activewear Sets",
     description:
       "Seamless training collections including performance tops, leggings, shorts, and matching sets.",
+    application:
+      "Coordinated sportswear ranges, wholesale activewear drops, and brand collection development.",
+    commonStyles:
+      "Sports bra and leggings sets, shorts sets, training tops, contour-knit panels, and textured knits.",
     customization:
       "Knit zones, fabric blend, sizing, color, logo placement, labels, and packing.",
     customers: "Sportswear brands, product developers, importers, and distributors.",
     icon: Dumbbell,
   },
   {
-    id: "womens-panties",
-    name: "Women's Panties",
+    id: "seamless-knit-tops",
+    name: "Seamless Knit Tops",
     description:
-      "Women's seamless panties developed for different rises, coverage, textures, and market positions.",
+      "Seamless knit tops for activewear, underwear-adjacent basics, and private label capsule ranges.",
+    application:
+      "Training tops, layering pieces, seamless basics, active lifestyle ranges, and sample development.",
+    commonStyles:
+      "Crop tops, tanks, short sleeves, long sleeves, ribbed textures, and body-mapped knit structures.",
     customization:
       "Style, knit structure, color, size grading, logo, wash label, and private label packing.",
-    customers: "Private label underwear brands, retailers, and wholesale programs.",
+    customers: "Activewear brands, underwear brands, private label buyers, and wholesale programs.",
     icon: Shirt,
   },
 ];
@@ -136,10 +157,29 @@ export default function ProductsPage() {
                       <h2 className="text-xl font-semibold text-[#211c18]">
                         {product.name}
                       </h2>
+                      {"secondaryId" in product ? (
+                        <span id={product.secondaryId} className="scroll-mt-28" />
+                      ) : null}
                       <p className="mt-3 text-sm leading-6 text-[#6c6259]">
                         {product.description}
                       </p>
                       <div className="mt-5 space-y-4 border-t border-[#ddd2c6] pt-4">
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                            Application
+                          </p>
+                          <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                            {product.application}
+                          </p>
+                        </div>
+                        <div>
+                          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                            Common Styles
+                          </p>
+                          <p className="mt-1 text-xs leading-5 text-[#776b60]">
+                            {product.commonStyles}
+                          </p>
+                        </div>
                         <div>
                           <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
                             Suitable For
@@ -157,6 +197,10 @@ export default function ProductsPage() {
                           </p>
                         </div>
                       </div>
+                      <p className="mt-5 border-t border-[#ddd2c6] pt-4 text-xs leading-5 text-[#7b7066]">
+                        MOQ is reviewed by product type, color, size range, and
+                        customization requirements.
+                      </p>
                       <div className="mt-auto flex flex-wrap gap-4 pt-6 text-sm font-semibold text-[#302720]">
                         <Link
                           href={`/contact?product=${encodeURIComponent(product.name)}`}
