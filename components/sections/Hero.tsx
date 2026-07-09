@@ -96,7 +96,13 @@ export function Hero() {
 
         <MotionReveal delay={0.08} className="relative min-h-[520px] sm:min-h-[520px] lg:min-h-[560px]">
           <div className="absolute left-0 top-0 h-[66%] w-full border border-[#bcae9f] bg-[#d8cbbb] p-4 shadow-[0_24px_55px_rgba(52,42,34,0.14)] sm:w-[77%]">
-            <div className="flex h-full flex-col justify-between border border-[#aa9a89] bg-[linear-gradient(135deg,rgba(255,250,243,0.22),rgba(52,42,34,0.1))] p-5">
+            <div className="relative flex h-full flex-col justify-between overflow-hidden border border-[#aa9a89] bg-[linear-gradient(135deg,rgba(255,250,243,0.32),rgba(52,42,34,0.12))] p-5">
+              <div className="absolute inset-x-0 top-0 h-12 bg-[linear-gradient(90deg,rgba(33,27,23,0.12),transparent)]" aria-hidden="true" />
+              <div className="absolute bottom-5 right-5 grid grid-cols-4 gap-1 opacity-35" aria-hidden="true">
+                {Array.from({ length: 16 }).map((_, index) => (
+                  <span key={index} className="size-2 border border-[#6f6256]" />
+                ))}
+              </div>
               <div className="flex items-start justify-between gap-4">
                 <Factory className="size-7 text-[#4f4238]" aria-hidden="true" />
                 <span className="max-w-[9.5rem] border border-[#b4a493] bg-[#f5efe5]/80 px-3 py-2 text-right text-[11px] font-semibold uppercase leading-4 text-[#625548]">
@@ -122,7 +128,8 @@ export function Hero() {
             whileHover={reduceMotion ? undefined : { scale: 1.015 }}
             transition={{ duration: 0.25 }}
           >
-            <div className="flex h-full flex-col justify-between border border-white/15 p-4">
+            <div className="relative flex h-full flex-col justify-between overflow-hidden border border-white/15 p-4">
+              <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,0.08),transparent_48%,rgba(255,255,255,0.04))]" aria-hidden="true" />
               <Cpu className="size-5 text-[#c8b49f]" aria-hidden="true" />
               <div>
                 <p className="font-semibold">Seamless knitting machines</p>
@@ -138,7 +145,8 @@ export function Hero() {
             whileHover={reduceMotion ? undefined : { scale: 1.012 }}
             transition={{ duration: 0.25 }}
           >
-            <div className="flex h-full flex-col justify-between border border-[#c7b8a8] p-4">
+            <div className="relative flex h-full flex-col justify-between overflow-hidden border border-[#c7b8a8] p-4">
+              <div className="absolute left-0 top-0 h-full w-10 bg-[#d7cabd]/70" aria-hidden="true" />
               <Images className="size-5 text-[#594b40]" aria-hidden="true" />
               <div>
                 <p className="font-semibold">Showroom samples</p>

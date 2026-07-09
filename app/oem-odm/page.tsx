@@ -4,6 +4,8 @@ import {
   ArrowUpRight,
   Boxes,
   CheckCircle2,
+  FileText,
+  Images,
   Layers3,
   PackageCheck,
   Palette,
@@ -78,6 +80,42 @@ const workflow = [
   "Packaging & Shipment",
 ];
 
+const buyerInputs = [
+  "Reference photo or garment sample",
+  "Tech pack or measurement direction",
+  "Target quantity and size range",
+  "Logo file and label requirements",
+  "Packaging request",
+  "Target market and product positioning",
+];
+
+const photoModules = [
+  {
+    title: "Fabric / yarn / swatch review",
+    note: "Add real yarn, swatch, and fabric handfeel review photos.",
+  },
+  {
+    title: "Color card / lab dip review",
+    note: "Add color card, lab dip, or color confirmation photography.",
+  },
+  {
+    title: "Size fitting / sample measurement",
+    note: "Add measurement table, size check, or fitting review photos.",
+  },
+  {
+    title: "Heat transfer logo / wash label",
+    note: "Add logo placement, heat transfer, and wash label detail photos.",
+  },
+  {
+    title: "Packaging / hangtag / polybag",
+    note: "Add private label packing, hangtag, polybag, and carton review photos.",
+  },
+  {
+    title: "Sample development table",
+    note: "Add sample room, development table, or pre-production review photos.",
+  },
+];
+
 export default function OemOdmPage() {
   return (
     <>
@@ -145,6 +183,42 @@ export default function OemOdmPage() {
         </div>
       </section>
 
+      <section className="bg-[#f2eade] py-16 sm:py-24">
+        <div className="site-container grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              Buyer Preparation
+            </p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              What buyers should send for review
+            </h2>
+            <p className="mt-5 text-base leading-7 text-[#6f655c]">
+              MOQ, sample timing, and bulk lead time are reviewed after product
+              details, material direction, customization needs, and order
+              requirements are confirmed.
+            </p>
+          </MotionReveal>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            {buyerInputs.map((item, index) => (
+              <MotionReveal key={item} delay={index * 0.04}>
+                <div className="flex gap-4 border border-[#d8ccbe] bg-[#fffaf3] p-5">
+                  <FileText className="mt-0.5 size-5 shrink-0 text-[#302720]" aria-hidden="true" />
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      Input {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-2 text-base font-semibold text-[#211c18]">
+                      {item}
+                    </h3>
+                  </div>
+                </div>
+              </MotionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="bg-[#211b17] py-16 text-[#f7f1e7] sm:py-24">
         <div className="site-container grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
           <MotionReveal>
@@ -176,6 +250,46 @@ export default function OemOdmPage() {
               </MotionReveal>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container">
+          <MotionReveal className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              Photo-ready OEM/ODM Modules
+            </p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              Add real customization photos when available
+            </h2>
+          </MotionReveal>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {photoModules.map((module, index) => (
+              <MotionReveal key={module.title} delay={index * 0.04}>
+                <article
+                  className="relative min-h-72 overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] p-5 shadow-[0_12px_30px_rgba(54,43,34,0.05)]"
+                  role="img"
+                  aria-label={`${module.title} photo placeholder`}
+                >
+                  <div className="absolute inset-4 border border-[#c4b5a5]" aria-hidden="true" />
+                  <div className="absolute inset-x-5 bottom-5 h-16 bg-[#e3d7c9]" aria-hidden="true" />
+                  <Images className="relative z-10 size-5 text-[#302720]" aria-hidden="true" />
+                  <div className="relative z-10 mt-24">
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      OEM Photo {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-3 text-lg font-semibold text-[#211c18]">
+                      {module.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-6 text-[#6c6259]">
+                      {module.note}
+                    </p>
+                  </div>
+                </article>
+              </MotionReveal>
+            ))}
+          </div>
         </div>
       </section>
     </>

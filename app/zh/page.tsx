@@ -39,15 +39,6 @@ const products: Array<{ name: string; description: string; icon: LucideIcon }> =
   { name: "无缝运动服饰", description: "覆盖运动上衣、套装和训练类无缝针织产品。", icon: Shirt },
 ];
 
-const capabilities = [
-  "70 台数字圆形无缝针织机",
-  "工厂车间、裁剪和缝制支持",
-  "热封 Logo 和洗标支持",
-  "实验室、水洗设备与验针区",
-  "女士内裤展示室和运动服饰展示室",
-  "打样开发与大货生产协调",
-];
-
 export default function ChineseHomePage() {
   return (
     <>
@@ -95,9 +86,9 @@ export default function ChineseHomePage() {
                   </span>
                 </div>
                 <div>
-                  <p className="text-2xl font-semibold">工厂车间照片位</p>
+                  <p className="text-2xl font-semibold">工厂外观/入口</p>
                   <p className="mt-2 max-w-xs text-sm leading-6 text-[#716357]">
-                    用于展示真实工厂入口、车间环境、无缝针织生产区域或整体样貌。
+                    用于展示真实工厂入口、车间环境或整体样貌。
                   </p>
                 </div>
               </div>
@@ -106,7 +97,7 @@ export default function ChineseHomePage() {
               <div className="flex h-full flex-col justify-between border border-white/15 p-4">
                 <Cpu className="size-5 text-[#c8b49f]" aria-hidden="true" />
                 <div>
-                  <p className="font-semibold">无缝针织机器</p>
+                  <p className="font-semibold">无缝针织车间</p>
                   <p className="mt-2 text-xs leading-5 text-[#cfc1b4]">70 台数字圆形无缝针织机</p>
                 </div>
               </div>
@@ -115,7 +106,7 @@ export default function ChineseHomePage() {
               <div className="flex h-full flex-col justify-between border border-[#c7b8a8] p-4">
                 <Images className="size-5 text-[#594b40]" aria-hidden="true" />
                 <div>
-                  <p className="font-semibold">展示室样品</p>
+                  <p className="font-semibold">内裤与运动服饰展示室</p>
                   <p className="mt-2 text-xs leading-5 text-[#74675b]">女士内裤、运动文胸、瑜伽服和运动服饰样品照片位</p>
                 </div>
               </div>
@@ -177,11 +168,21 @@ export default function ChineseHomePage() {
             </p>
           </MotionReveal>
           <div className="grid gap-4 sm:grid-cols-2">
-            {capabilities.map((item, index) => (
+            {[
+              "工厂外观/入口",
+              "无缝针织车间",
+              "裁剪缝制区",
+              "热转印 Logo / 洗标区",
+              "验针 / 质检区",
+              "内裤与运动服饰展示室",
+            ].map((item, index) => (
               <MotionReveal key={item} delay={index * 0.04}>
                 <div className="border border-white/10 bg-white/[0.04] p-5">
-                  <p className="text-xs font-semibold text-[#b9aa9a]">{String(index + 1).padStart(2, "0")}</p>
+                  <p className="text-xs font-semibold text-[#b9aa9a]">照片位 {String(index + 1).padStart(2, "0")}</p>
                   <h3 className="mt-3 font-semibold text-[#fffaf3]">{item}</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#cfc3b5]">
+                    后续替换为真实工厂、生产、质检或展示室照片。
+                  </p>
                 </div>
               </MotionReveal>
             ))}

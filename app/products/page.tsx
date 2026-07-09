@@ -23,18 +23,33 @@ export const metadata: Metadata = {
 const products = [
   {
     id: "seamless-underwear",
-    secondaryId: "womens-panties",
-    name: "Seamless Panties / No-show Underwear",
+    name: "Seamless Underwear",
     description:
-      "Comfort-led seamless panties for no-show, everyday, and private label underwear programs.",
+      "Seamless underwear programs for no-show, everyday, and private label basics.",
     application:
-      "Everyday underwear, invisible underwear ranges, retail basics, and private label panty programs.",
+      "Everyday underwear, invisible underwear ranges, retail basics, and comfort-led underwear lines.",
     commonStyles:
-      "Briefs, hipsters, mid-rise, high-rise, bonded edge, laser-cut look, and soft waistband options.",
+      "No-show briefs, bonded edge styles, soft waistband underwear, and seamless basics.",
     customization:
       "Fabric composition, color, waistband, logo, wash label, and packaging.",
     customers: "Underwear brands, retailers, importers, and wholesalers.",
+    photoLabel: "Product flat lay / showroom sample to be added",
     icon: ScanLine,
+  },
+  {
+    id: "womens-panties",
+    name: "Women's Panties",
+    description:
+      "Women's seamless panties developed for different rises, coverage, textures, and market positions.",
+    application:
+      "Private label panty programs, retail underwear capsules, wholesale basics, and sourcing projects.",
+    commonStyles:
+      "Briefs, hipsters, mid-rise, high-rise, laser-cut look, soft edge, and textured seamless panties.",
+    customization:
+      "Rise, coverage, knit structure, waistband, color, size grading, logo, wash label, and packing.",
+    customers: "Private label underwear brands, retailers, importers, and wholesale programs.",
+    photoLabel: "Panties flat lay / underwear showroom sample to be added",
+    icon: Shirt,
   },
   {
     id: "sports-bra",
@@ -48,11 +63,12 @@ const products = [
     customization:
       "Support structure, pads, straps, color, size, heat transfer logo, and labels.",
     customers: "Fitness brands, sports retailers, yoga brands, and wholesalers.",
+    photoLabel: "Sports bra sample / showroom display to be added",
     icon: HeartPulse,
   },
   {
     id: "yoga-wear",
-    name: "Yoga Tops / Leggings / Shorts",
+    name: "Yoga Wear",
     description:
       "Seamless yoga bras, leggings, shorts, and tops developed as individual styles or matching sets.",
     application:
@@ -62,6 +78,7 @@ const products = [
     customization:
       "Fabric handfeel, knit texture, colorways, size range, logo, and packing.",
     customers: "Yoga labels, studio lines, activewear buyers, and sourcing teams.",
+    photoLabel: "Yoga wear set / model reference to be added",
     icon: Activity,
   },
   {
@@ -76,6 +93,7 @@ const products = [
     customization:
       "Knit zones, fabric blend, sizing, color, logo placement, labels, and packing.",
     customers: "Sportswear brands, product developers, importers, and distributors.",
+    photoLabel: "Activewear set / coordinated sample photo to be added",
     icon: Dumbbell,
   },
   {
@@ -90,6 +108,7 @@ const products = [
     customization:
       "Style, knit structure, color, size grading, logo, wash label, and private label packing.",
     customers: "Activewear brands, underwear brands, private label buyers, and wholesale programs.",
+    photoLabel: "Seamless knit top / showroom sample to be added",
     icon: Shirt,
   },
 ];
@@ -144,22 +163,24 @@ export default function ProductsPage() {
                     className="group flex min-h-[31rem] scroll-mt-28 flex-col overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] shadow-[0_12px_30px_rgba(54,43,34,0.06)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(54,43,34,0.1)]"
                   >
                     <div
-                      className="flex aspect-[4/3] flex-col justify-between bg-[#e6dbce] p-5"
+                      className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden bg-[#e6dbce] p-5"
                       role="img"
                       aria-label={`${product.name} image placeholder`}
                     >
-                      <span className="text-xs font-semibold text-[#77695d]">
+                      <div className="absolute inset-3 border border-[#c4b5a5]" aria-hidden="true" />
+                      <div className="absolute bottom-4 left-4 right-4 h-14 bg-[#d8cbbb]/70" aria-hidden="true" />
+                      <span className="relative text-xs font-semibold text-[#77695d]">
                         PRODUCT / {String(index + 1).padStart(2, "0")}
                       </span>
-                      <Icon className="size-10 text-[#302720]" strokeWidth={1.5} aria-hidden="true" />
+                      <Icon className="relative size-10 text-[#302720]" strokeWidth={1.5} aria-hidden="true" />
+                      <span className="relative max-w-[13rem] text-xs font-semibold leading-5 text-[#5f5349]">
+                        {product.photoLabel}
+                      </span>
                     </div>
                     <div className="flex flex-1 flex-col p-5">
                       <h2 className="text-xl font-semibold text-[#211c18]">
                         {product.name}
                       </h2>
-                      {"secondaryId" in product ? (
-                        <span id={product.secondaryId} className="scroll-mt-28" />
-                      ) : null}
                       <p className="mt-3 text-sm leading-6 text-[#6c6259]">
                         {product.description}
                       </p>
@@ -182,7 +203,7 @@ export default function ProductsPage() {
                         </div>
                         <div>
                           <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
-                            Suitable For
+                            Buyer Type
                           </p>
                           <p className="mt-1 text-xs leading-5 text-[#776b60]">
                             {product.customers}
@@ -190,7 +211,7 @@ export default function ProductsPage() {
                         </div>
                         <div>
                           <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
-                            Customization Options
+                            Customizable Details
                           </p>
                           <p className="mt-1 text-xs leading-5 text-[#776b60]">
                             {product.customization}

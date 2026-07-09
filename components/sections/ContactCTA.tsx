@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Check, MessageSquareText } from "lucide-react";
+import { ArrowUpRight, Check, Images, MessageSquareText } from "lucide-react";
 import { MotionReveal } from "@/components/ui/MotionReveal";
 
 const projectSupport = [
@@ -13,7 +13,7 @@ export function ContactCTA() {
   return (
     <section className="bg-[#1f1916] py-20 text-[#f8f1e8] sm:py-24" aria-labelledby="contact-cta-title">
       <div className="site-container">
-        <MotionReveal className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-20">
+        <MotionReveal className="grid gap-10 lg:grid-cols-[1fr_0.78fr_0.72fr] lg:items-end lg:gap-10">
           <div>
             <div className="flex size-11 items-center justify-center border border-white/15 text-[#c7ae96]">
               <MessageSquareText className="size-5" aria-hidden="true" />
@@ -34,6 +34,24 @@ export function ContactCTA() {
               are confirmed. The inquiry form remains a preview form until
               email or CRM delivery is connected.
             </p>
+          </div>
+          <div
+            className="relative min-h-72 overflow-hidden border border-white/15 bg-white/[0.04] p-5"
+            role="img"
+            aria-label="Sample review and packing photo placeholder"
+          >
+            <div className="absolute inset-4 border border-white/15" aria-hidden="true" />
+            <div className="absolute inset-x-5 bottom-5 h-16 bg-[#3a3029]" aria-hidden="true" />
+            <Images className="relative z-10 size-6 text-[#c7ae96]" aria-hidden="true" />
+            <div className="relative z-10 mt-24">
+              <p className="text-lg font-semibold text-[#fffaf3]">
+                Sample review / packing photo
+              </p>
+              <p className="mt-2 text-sm leading-6 text-[#cfc3b5]">
+                Add a real showroom, sample table, packing, or order review
+                photo to support final inquiry conversion.
+              </p>
+            </div>
           </div>
           <div>
             <ul className="border-t border-white/15">

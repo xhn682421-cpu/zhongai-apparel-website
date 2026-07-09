@@ -17,6 +17,7 @@ const productCategories = [
     href: "/products#seamless-underwear",
     icon: ScanLine,
     code: "UNDERWEAR / 01",
+    photoLabel: "Product flat lay / showroom sample to be added",
   },
   {
     name: "Yoga Wear",
@@ -28,6 +29,7 @@ const productCategories = [
     href: "/products#yoga-wear",
     icon: Activity,
     code: "YOGA / 02",
+    photoLabel: "Yoga set sample / model reference to be added",
   },
   {
     name: "Sports Bras",
@@ -39,6 +41,7 @@ const productCategories = [
     href: "/products#sports-bra",
     icon: HeartPulse,
     code: "SPORTS BRA / 03",
+    photoLabel: "Sports bra sample photo to be added",
   },
   {
     name: "Activewear",
@@ -50,6 +53,7 @@ const productCategories = [
     href: "/products#seamless-activewear",
     icon: Dumbbell,
     code: "ACTIVEWEAR / 04",
+    photoLabel: "Activewear set / showroom sample to be added",
   },
 ];
 
@@ -88,12 +92,21 @@ export function ProductCategories() {
                   whileHover={reduceMotion ? undefined : { y: -7 }}
                   transition={{ duration: 0.25, ease: "easeOut" }}
                 >
-                  <div className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden bg-[#e6dbce] p-5">
+                  <div
+                    className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden bg-[#e6dbce] p-5"
+                    role="img"
+                    aria-label={`${category.name} future product photo placeholder`}
+                  >
+                    <div className="absolute inset-3 border border-[#c4b5a5]" aria-hidden="true" />
+                    <div className="absolute bottom-4 left-4 right-4 h-12 bg-[#d8cbbb]/70" aria-hidden="true" />
                     <div className="absolute -right-10 -top-10 size-36 rounded-full border border-[#cabbab] opacity-70 transition-transform duration-300 group-hover:scale-110" />
                     <p className="relative text-xs font-semibold text-[#77695d]">
                       {category.code}
                     </p>
                     <Icon className="relative size-10 text-[#332a24]" strokeWidth={1.5} aria-hidden="true" />
+                    <p className="relative max-w-[12rem] text-xs font-semibold leading-5 text-[#5f5349]">
+                      {category.photoLabel}
+                    </p>
                   </div>
                   <div className="flex flex-1 flex-col p-5">
                     <h3 className="text-xl font-semibold text-[#211c18]">

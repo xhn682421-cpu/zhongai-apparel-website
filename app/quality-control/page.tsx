@@ -4,6 +4,7 @@ import {
   ArrowUpRight,
   CheckCircle2,
   ClipboardCheck,
+  Images,
   PackageCheck,
   ScanLine,
   ShieldCheck,
@@ -63,6 +64,33 @@ const checks = [
     description:
       "Use needle detection as part of final checking before packing and shipment preparation.",
     icon: ScanLine,
+  },
+];
+
+const qcPhotos = [
+  {
+    title: "Yarn / material inspection",
+    value: "Helps buyers confirm material direction before knitting preparation.",
+  },
+  {
+    title: "Raw white fabric inspection",
+    value: "Supports 100% raw white fabric inspection before dyeing and finishing coordination.",
+  },
+  {
+    title: "Dyed fabric inspection",
+    value: "Supports 100% dyed fabric inspection before garment processing.",
+  },
+  {
+    title: "Finished garment inspection",
+    value: "Supports 100% final garment inspection for workmanship and order details.",
+  },
+  {
+    title: "Needle detection",
+    value: "Helps reduce shipment risk before packing and release.",
+  },
+  {
+    title: "OQC / packing before shipment",
+    value: "Outgoing quality control based on AQL 2.5 helps buyers review order release.",
   },
 ];
 
@@ -155,6 +183,55 @@ export default function QualityControlPage() {
               </div>
             </MotionReveal>
           ))}
+        </div>
+      </section>
+
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container">
+          <MotionReveal className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              QC Photo Positions
+            </p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              Add real inspection photos to support buyer confidence
+            </h2>
+            <p className="mt-5 text-base leading-7 text-[#6f655c]">
+              These photo areas are reserved for real inspection, needle
+              detection, packing, and outgoing control images. They should not
+              be replaced with stock or unverifiable photos.
+            </p>
+          </MotionReveal>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {qcPhotos.map((photo, index) => (
+              <MotionReveal key={photo.title} delay={index * 0.04}>
+                <article
+                  className="relative min-h-72 overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] p-5 shadow-[0_12px_30px_rgba(54,43,34,0.05)]"
+                  role="img"
+                  aria-label={`${photo.title} photo placeholder`}
+                >
+                  <div className="absolute inset-4 border border-[#c4b5a5]" aria-hidden="true" />
+                  <div className="absolute right-5 top-5 grid grid-cols-3 gap-1 opacity-40" aria-hidden="true">
+                    {Array.from({ length: 9 }).map((_, dotIndex) => (
+                      <span key={dotIndex} className="size-2 border border-[#6f6256]" />
+                    ))}
+                  </div>
+                  <Images className="relative z-10 size-5 text-[#302720]" aria-hidden="true" />
+                  <div className="relative z-10 mt-24">
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      QC Photo {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-3 text-lg font-semibold text-[#211c18]">
+                      {photo.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-6 text-[#6c6259]">
+                      {photo.value}
+                    </p>
+                  </div>
+                </article>
+              </MotionReveal>
+            ))}
+          </div>
         </div>
       </section>
     </>
