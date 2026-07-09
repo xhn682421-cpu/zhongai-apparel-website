@@ -17,7 +17,7 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 export const metadata: Metadata = {
   title: "无缝服饰 OEM/ODM 定制服务",
   description:
-    "Diyuan Apparel 提供面料定制、颜色定制、尺码开发、Logo / 洗标定制、包装定制、样衣开发和大货生产等无缝服饰 OEM/ODM 支持。",
+    "钟爱服饰 Zhongai Apparel 提供面料定制、颜色定制、尺码开发、Logo / 洗标定制、包装定制、样衣开发和大货生产等无缝服饰 OEM/ODM 支持。",
   alternates: {
     canonical: "/zh/oem-odm",
     languages: { en: "/oem-odm", "zh-CN": "/zh/oem-odm" },

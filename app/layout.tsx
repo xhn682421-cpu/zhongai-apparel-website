@@ -19,11 +19,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Seamless Underwear & Sportswear Manufacturer China | Diyuan Apparel",
-    template: "%s | Diyuan Apparel",
+    default: "Seamless Underwear & Sportswear Manufacturer China | Zhongai Apparel",
+    template: "%s | Zhongai Apparel",
   },
   description:
-    "Diyuan Apparel is a Yiwu seamless underwear and sportswear manufacturer with 70 digital circular knitting machines and OEM/ODM support.",
+    "Zhongai Apparel is a Yiwu-based seamless underwear and sportswear OEM/ODM manufacturer.",
   keywords: [
     "seamless underwear manufacturer",
     "seamless activewear manufacturer",

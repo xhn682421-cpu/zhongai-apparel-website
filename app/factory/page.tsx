@@ -16,7 +16,7 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 export const metadata: Metadata = {
   title: "Yiwu Seamless Underwear Factory",
   description:
-    "Explore Diyuan Apparel's Yiwu underwear factory with 70 digital circular seamless knitting machines, garment workshops, laboratory, and showrooms.",
+    "Explore Zhongai Apparel, a Yiwu-based seamless underwear and sportswear OEM/ODM manufacturer with 70 digital circular seamless knitting machines.",
   alternates: {
     canonical: "/factory",
     languages: { en: "/factory", "zh-CN": "/zh/factory" },
@@ -116,9 +116,10 @@ export default function FactoryPage() {
           </MotionReveal>
           <MotionReveal delay={0.08}>
             <p className="text-base leading-7 text-[#cfc3b5]">
-              Diyuan Apparel combines digital seamless knitting with garment
-              processing, branding support, inspection, laboratory support, and
-              OEM/ODM coordination for overseas B2B orders.
+              Zhongai Apparel is a Yiwu-based seamless underwear and sportswear
+              OEM/ODM manufacturer, combining digital seamless knitting with
+              garment processing, branding support, inspection, laboratory
+              support, and OEM/ODM coordination.
             </p>
             <Link
               href="/quality-control"

@@ -6,9 +6,9 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 import { activeSocialLinks } from "@/data/socialLinks";
 
 export const metadata: Metadata = {
-  title: "联系 Diyuan Apparel 并发送询盘",
+  title: "联系钟爱服饰 Zhongai Apparel 并发送询盘",
   description:
-    "联系位于义乌的 Diyuan Apparel，沟通无缝内裤、运动服饰、自有品牌和 OEM/ODM 制造需求。",
+    "联系钟爱服饰 Zhongai Apparel，沟通无缝内裤、运动服饰、自有品牌和 OEM/ODM 制造需求。",
   alternates: {
     canonical: "/zh/contact",
     languages: { en: "/contact", "zh-CN": "/zh/contact" },
@@ -20,8 +20,8 @@ const companyDetails: Array<{
   value: string;
   icon: LucideIcon;
 }> = [
-  { label: "品牌名称", value: "Diyuan Apparel", icon: Building2 },
-  { label: "公司主体", value: "义乌市钟爱服饰有限公司 / Yiwu Love Clothing Co., Ltd.", icon: Building2 },
+  { label: "品牌名称", value: "钟爱服饰 Zhongai Apparel", icon: Building2 },
+  { label: "公司主体", value: "Yiwu Zhongai Apparel Co., Ltd.", icon: Building2 },
   { label: "所在地", value: "中国浙江省义乌市", icon: MapPin },
 ];
 
@@ -31,7 +31,7 @@ export default function ChineseContactPage() {
       <div className="site-container grid gap-12 lg:grid-cols-[0.76fr_1.24fr] lg:gap-16">
         <div>
           <MotionReveal>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">联系 Diyuan Apparel</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">联系钟爱服饰 Zhongai Apparel</p>
             <h1 className="mt-4 text-4xl font-bold leading-[1.08] sm:text-5xl">
               发送您的无缝服饰项目询盘
             </h1>

@@ -45,16 +45,16 @@ export function Hero() {
         <MotionReveal className="relative z-10">
           <div className="inline-flex items-center gap-2 border border-[#c9baaa] bg-[#fffaf1] px-3 py-2 text-xs font-semibold uppercase text-[#66584c]">
             <Factory className="size-4" aria-hidden="true" />
-            Diyuan Apparel · Yiwu seamless OEM/ODM factory
+            Zhongai Apparel · Yiwu seamless OEM/ODM factory
           </div>
           <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-[1.06] text-[#1c1815] sm:text-5xl lg:text-[3.65rem]">
             Seamless underwear and sportswear manufacturing for private label brands
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-[#665d55]">
-            Diyuan Apparel supports private label seamless underwear,
+            Zhongai Apparel is a Yiwu-based seamless underwear and sportswear
+            OEM/ODM manufacturer. We support private label seamless underwear,
             activewear, sports bras, and yoga wear with 70 digital seamless
-            knitting machines, OEM/ODM development, and AQL 2.5 outgoing
-            quality control.
+            knitting machines and AQL 2.5 outgoing quality control.
           </p>
           <div className="mt-6 flex flex-wrap gap-2">
             {[

@@ -46,7 +46,7 @@ export function WhyChooseUs() {
             id="why-choose-title"
             className="mt-3 text-3xl font-bold leading-tight text-slate-950 sm:text-4xl"
           >
-            Why Choose Diyuan Apparel
+            Why Choose Zhongai Apparel
           </h2>
           <p className="mt-5 max-w-xl text-base leading-7 text-slate-600">
             We help private label brands and sourcing teams develop seamless

@@ -17,7 +17,7 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 export const metadata: Metadata = {
   title: "义乌无缝内裤与运动服饰工厂",
   description:
-    "了解义乌市钟爱服饰有限公司的 70 台数字圆形无缝针织机、工厂车间、裁剪缝制车间、实验室、水洗设备、验针区和产品展示室。",
+    "了解钟爱服饰 Zhongai Apparel 的 70 台数字圆形无缝针织机、工厂车间、裁剪缝制车间、实验室、水洗设备、验针区和产品展示室。",
   alternates: {
     canonical: "/zh/factory",
     languages: { en: "/factory", "zh-CN": "/zh/factory" },
@@ -56,7 +56,7 @@ export default function ChineseFactoryPage() {
           </MotionReveal>
           <MotionReveal delay={0.08}>
             <p className="text-base leading-7 text-[#cfc3b5]">
-              Diyuan Apparel 将数字无缝针织、成衣加工、热封 Logo / 洗标支持、实验室和水洗设备、验针及展示室结合，用于支持品牌客户的 OEM/ODM 项目。
+              钟爱服饰 Zhongai Apparel 是一家位于义乌的无缝内裤与运动服饰 OEM/ODM 工厂，将数字无缝针织、成衣加工、热封 Logo / 洗标支持、实验室和水洗设备、验针及展示室结合，用于支持品牌客户项目。
             </p>
             <Link href="/zh/quality-control" className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 border border-[#b9aa9a] px-6 text-sm font-semibold text-[#fffaf3] transition-colors hover:bg-white/10">
               查看质量控制

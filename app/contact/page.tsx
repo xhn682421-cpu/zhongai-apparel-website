@@ -8,7 +8,7 @@ import { activeSocialLinks } from "@/data/socialLinks";
 export const metadata: Metadata = {
   title: "Contact Seamless Apparel Manufacturer",
   description:
-    "Contact Diyuan Apparel in Yiwu, China for seamless underwear, activewear, sportswear, private label, and OEM/ODM manufacturing inquiries.",
+    "Contact Zhongai Apparel in Yiwu, China for seamless underwear, activewear, sportswear, private label, and OEM/ODM manufacturing inquiries.",
   alternates: {
     canonical: "/contact",
     languages: { en: "/contact", "zh-CN": "/zh/contact" },
@@ -20,10 +20,10 @@ const companyDetails: Array<{
   value: string;
   icon: LucideIcon;
 }> = [
-  { label: "Company Name", value: "Diyuan Apparel", icon: Building2 },
+  { label: "Company Name", value: "Zhongai Apparel", icon: Building2 },
   {
     label: "Legal Company",
-    value: "Yiwu Love Clothing Co., Ltd.",
+    value: "Yiwu Zhongai Apparel Co., Ltd.",
     icon: Building2,
   },
   { label: "Location", value: "Yiwu, Zhejiang, China", icon: MapPin },
@@ -36,7 +36,7 @@ export default function ContactPage() {
         <div>
           <MotionReveal>
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
-              Contact Diyuan Apparel
+              Contact Zhongai Apparel
             </p>
             <h1 className="mt-4 text-4xl font-bold leading-[1.08] sm:text-5xl">
               Send your seamless apparel inquiry

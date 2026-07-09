@@ -88,9 +88,9 @@ export default function ProductsPage() {
           </MotionReveal>
           <MotionReveal delay={0.08}>
             <p className="text-base leading-7 text-[#6f655c]">
-              Diyuan Apparel supports product development and bulk production
-              across seamless underwear and sportswear categories for overseas
-              brands, wholesalers, and sourcing teams.
+              Zhongai Apparel is a Yiwu-based seamless underwear and sportswear
+              OEM/ODM manufacturer, supporting product development and bulk
+              production for overseas brands, wholesalers, and sourcing teams.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Link

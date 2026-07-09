@@ -10,10 +10,10 @@ import { SampleLeadTime } from "@/components/sections/SampleLeadTime";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Seamless Underwear & Sportswear Manufacturer China | Diyuan Apparel",
+    absolute: "Seamless Underwear & Sportswear Manufacturer China | Zhongai Apparel",
   },
   description:
-    "Diyuan Apparel is a Yiwu seamless underwear and sportswear manufacturer with 70 digital circular knitting machines and OEM/ODM support.",
+    "Zhongai Apparel is a Yiwu-based seamless underwear and sportswear OEM/ODM manufacturer.",
   alternates: {
     canonical: "/",
     languages: { en: "/", "zh-CN": "/zh" },

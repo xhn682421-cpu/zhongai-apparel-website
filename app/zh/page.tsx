@@ -18,7 +18,7 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 export const metadata: Metadata = {
   title: "义乌无缝内裤与运动服饰制造商",
   description:
-    "Diyuan Apparel（义乌市钟爱服饰有限公司）拥有 70 台数字圆形无缝针织机，为品牌客户提供无缝内裤、运动服饰和 OEM/ODM 定制支持。",
+    "钟爱服饰 Zhongai Apparel 是一家位于义乌的无缝内裤与运动服饰 OEM/ODM 工厂。",
   alternates: {
     canonical: "/zh",
     languages: { en: "/", "zh-CN": "/zh" },
@@ -56,13 +56,13 @@ export default function ChineseHomePage() {
           <MotionReveal>
             <div className="inline-flex items-center gap-2 border border-[#c9baaa] bg-[#fffaf1] px-3 py-2 text-xs font-semibold uppercase text-[#66584c]">
               <Factory className="size-4" aria-hidden="true" />
-              Diyuan Apparel · 义乌无缝 OEM/ODM 工厂
+              钟爱服饰 Zhongai Apparel · 义乌无缝 OEM/ODM 工厂
             </div>
             <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-[1.08] text-[#1c1815] sm:text-5xl">
               义乌无缝内裤与运动服饰 OEM/ODM 制造商
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[#665d55]">
-              义乌市钟爱服饰有限公司以 70 台数字圆形无缝针织机为基础，为品牌客户和采购团队提供无缝内裤、瑜伽服、运动文胸与运动服饰的打样开发、定制和大货生产支持。
+              钟爱服饰 Zhongai Apparel 是一家位于义乌的无缝内裤与运动服饰 OEM/ODM 工厂，以 70 台数字圆形无缝针织机为基础，为品牌客户和采购团队提供打样开发、定制和大货生产支持。
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {["70 台数字圆形无缝针织机", "OEM/ODM 定制", "AQL 2.5 出货质检", "工厂车间与展示室"].map((item) => (

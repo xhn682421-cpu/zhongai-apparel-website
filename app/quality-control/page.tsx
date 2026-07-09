@@ -14,7 +14,7 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 export const metadata: Metadata = {
   title: "AQL 2.5 Apparel Quality Control",
   description:
-    "See Diyuan Apparel's quality process for yarn, fabric, finished garments, 100% inspections, AQL 2.5 outgoing control, and needle detection.",
+    "See Zhongai Apparel's quality process for seamless underwear and sportswear OEM/ODM production, including AQL 2.5 outgoing control.",
   alternates: {
     canonical: "/quality-control",
     languages: { en: "/quality-control", "zh-CN": "/zh/quality-control" },
@@ -81,9 +81,10 @@ export default function QualityControlPage() {
           </MotionReveal>
           <MotionReveal delay={0.08}>
             <p className="text-base leading-7 text-[#cfc3b5]">
-              Diyuan Apparel uses defined checking stages across materials,
-              fabric, garment production, packing preparation, and final order
-              release.
+              Zhongai Apparel is a Yiwu-based seamless underwear and sportswear
+              OEM/ODM manufacturer with defined checking stages across
+              materials, fabric, garment production, packing preparation, and
+              final order release.
             </p>
             <Link
               href="/factory"

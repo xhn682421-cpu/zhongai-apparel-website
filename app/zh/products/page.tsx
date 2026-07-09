@@ -13,7 +13,7 @@ import { MotionReveal } from "@/components/ui/MotionReveal";
 export const metadata: Metadata = {
   title: "无缝内裤与运动服饰产品",
   description:
-    "查看 Diyuan Apparel 的无缝女士内裤、无缝运动文胸、无缝瑜伽服、无缝运动上衣和运动服饰套装 OEM/ODM 产品范围。",
+    "查看钟爱服饰 Zhongai Apparel 的无缝女士内裤、无缝运动文胸、无缝瑜伽服、无缝运动上衣和运动服饰套装 OEM/ODM 产品范围。",
   alternates: {
     canonical: "/zh/products",
     languages: { en: "/products", "zh-CN": "/zh/products" },
@@ -78,7 +78,7 @@ export default function ChineseProductsPage() {
           </MotionReveal>
           <MotionReveal delay={0.08}>
             <p className="text-base leading-7 text-[#6f655c]">
-              Diyuan Apparel 为品牌、批发商和采购团队提供无缝女士内裤、运动文胸、瑜伽服、运动上衣和套装类产品的开发与大货生产支持。
+              钟爱服饰 Zhongai Apparel 是一家位于义乌的无缝内裤与运动服饰 OEM/ODM 工厂，为品牌、批发商和采购团队提供产品开发与大货生产支持。
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Link href="/zh/contact" className="inline-flex min-h-12 items-center justify-center gap-2 bg-[#211b17] px-6 text-sm font-semibold text-[#fffaf3] transition-colors hover:bg-[#3b3029]">

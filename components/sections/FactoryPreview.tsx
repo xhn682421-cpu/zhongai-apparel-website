@@ -48,7 +48,7 @@ export function FactoryPreview() {
       <div className="site-container">
         <MotionReveal>
           <SectionHeader
-            eyebrow="Inside Diyuan Apparel"
+            eyebrow="Inside Zhongai Apparel"
             title="A real factory story, ready for real photography"
             description="The production setup combines seamless knitting with garment processing, finishing, inspection, laboratory support, and dedicated underwear and sportswear showrooms."
             inverted

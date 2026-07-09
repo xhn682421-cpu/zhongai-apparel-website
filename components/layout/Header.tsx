@@ -43,10 +43,10 @@ export function Header() {
         <Link
           href={homeHref}
           className="flex shrink-0 flex-col justify-center pr-2 text-[#211c18]"
-          aria-label={isChinese ? "Diyuan Apparel 中文首页" : "Diyuan Apparel home"}
+          aria-label={isChinese ? "Zhongai Apparel 中文首页" : "Zhongai Apparel home"}
         >
           <span className="text-xl font-bold leading-none tracking-[0.01em]">
-            Diyuan Apparel
+            Zhongai Apparel
           </span>
           <span className="mt-1 hidden text-[11px] font-semibold uppercase tracking-[0.14em] text-[#8a7a69] sm:block">
             Seamless OEM/ODM Factory
