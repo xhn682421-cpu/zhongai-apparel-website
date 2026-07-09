@@ -5,6 +5,7 @@ import {
   ArrowUpRight,
   CheckCircle2,
   ClipboardCheck,
+  Images,
   PackageCheck,
   ScanLine,
   ShieldCheck,
@@ -30,6 +31,33 @@ const checks: Array<{ title: string; description: string; icon: LucideIcon }> = 
   { title: "成衣 100% 检验", description: "对成衣工艺和订单确认细节进行 100% 检验。", icon: ShieldCheck },
   { title: "OQC AQL 2.5", description: "订单放行前依据 AQL 2.5 进行出货质量控制。", icon: PackageCheck },
   { title: "验针", description: "包装和出货准备前进行验针检查。", icon: ScanLine },
+];
+
+const qcPhotos = [
+  {
+    title: "纱线 / 材料检验",
+    value: "帮助买家在生产前确认材料方向和基础稳定性。",
+  },
+  {
+    title: "原白布检验",
+    value: "配合原白布 100% 检验，减少后续染整和生产风险。",
+  },
+  {
+    title: "染色布检验",
+    value: "配合染色布 100% 检验，帮助确认颜色和布面状态。",
+  },
+  {
+    title: "成衣检验",
+    value: "配合成衣 100% 检验，帮助私标订单保持工艺和细节一致。",
+  },
+  {
+    title: "验针",
+    value: "出货前增加验针环节，有助于降低包装和出货风险。",
+  },
+  {
+    title: "出货前 OQC / 包装检查",
+    value: "基于 AQL 2.5 的出货检查，帮助买家在订单放行前复核风险。",
+  },
 ];
 
 export default function ChineseQualityPage() {
@@ -101,6 +129,49 @@ export default function ChineseQualityPage() {
               </div>
             </MotionReveal>
           ))}
+        </div>
+      </section>
+
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container">
+          <MotionReveal className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              质检图片位
+            </p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              后续可加入真实检验照片，方便客户理解质检流程
+            </h2>
+            <p className="mt-5 text-base leading-7 text-[#6f655c]">
+              这些位置用于放真实的材料检验、面料检验、成衣检验、验针、包装和 OQC 照片。不要使用无法核实的库存图或证书式夸张表达。
+            </p>
+          </MotionReveal>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {qcPhotos.map((photo, index) => (
+              <MotionReveal key={photo.title} delay={index * 0.04}>
+                <article
+                  className="relative min-h-72 overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] p-5 shadow-[0_12px_30px_rgba(54,43,34,0.05)]"
+                  role="img"
+                  aria-label={`${photo.title}图片占位`}
+                >
+                  <div className="absolute inset-4 border border-[#c4b5a5]" aria-hidden="true" />
+                  <div className="absolute right-5 top-5 grid grid-cols-3 gap-1 opacity-40" aria-hidden="true">
+                    {Array.from({ length: 9 }).map((_, dotIndex) => (
+                      <span key={dotIndex} className="size-2 border border-[#6f6256]" />
+                    ))}
+                  </div>
+                  <Images className="relative z-10 size-5 text-[#302720]" aria-hidden="true" />
+                  <div className="relative z-10 mt-24">
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      质检图片位 {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-3 text-lg font-semibold text-[#211c18]">{photo.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-[#6c6259]">{photo.value}</p>
+                  </div>
+                </article>
+              </MotionReveal>
+            ))}
+          </div>
         </div>
       </section>
     </>

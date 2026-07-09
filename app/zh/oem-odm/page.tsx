@@ -5,6 +5,8 @@ import {
   ArrowUpRight,
   Boxes,
   CheckCircle2,
+  FileText,
+  Images,
   Layers3,
   PackageCheck,
   Palette,
@@ -42,6 +44,43 @@ const workflow = [
   "大货生产",
   "质量检验",
   "包装与出货",
+];
+
+const buyerInputs = [
+  "参考款图片",
+  "技术包 / 尺码表",
+  "目标数量",
+  "尺码范围",
+  "Logo 文件",
+  "包装需求",
+  "目标市场",
+];
+
+const photoModules = [
+  {
+    title: "面料 / 纱线 / 色卡确认",
+    note: "后续可放真实纱线、面料小样、色卡和手感确认照片。",
+  },
+  {
+    title: "颜色卡 / 染色样 / Lab Dip 确认",
+    note: "后续可放颜色卡、Lab Dip 或订单颜色确认照片。",
+  },
+  {
+    title: "尺码测量 / 样衣试版",
+    note: "后续可放样衣测量、尺寸核对或试版沟通照片。",
+  },
+  {
+    title: "热转印 Logo / 洗标",
+    note: "后续可放 Logo 位置、热转印效果和洗标细节照片。",
+  },
+  {
+    title: "包装 / 吊牌 / 胶袋",
+    note: "后续可放吊牌、胶袋、尺码贴、装箱和私标包装照片。",
+  },
+  {
+    title: "样衣开发台 / 打样过程",
+    note: "后续可放样衣开发台、打样过程或产前样确认照片。",
+  },
 ];
 
 export default function ChineseOemPage() {
@@ -92,6 +131,36 @@ export default function ChineseOemPage() {
         </div>
       </section>
 
+      <section className="bg-[#f2eade] py-16 sm:py-24">
+        <div className="site-container grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
+          <MotionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">资料准备</p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              买家询盘时建议提供哪些资料
+            </h2>
+            <p className="mt-5 text-base leading-7 text-[#6f655c]">
+              MOQ、打样时间和大货周期需要根据产品类型、材料方向、定制细节和订单要求来评估，不建议在资料不完整时写死。
+            </p>
+          </MotionReveal>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            {buyerInputs.map((item, index) => (
+              <MotionReveal key={item} delay={index * 0.04}>
+                <div className="flex gap-4 border border-[#d8ccbe] bg-[#fffaf3] p-5">
+                  <FileText className="mt-0.5 size-5 shrink-0 text-[#302720]" aria-hidden="true" />
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      资料 {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-2 text-base font-semibold text-[#211c18]">{item}</h3>
+                  </div>
+                </div>
+              </MotionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="bg-[#211b17] py-16 text-[#f7f1e7] sm:py-24">
         <div className="site-container grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
           <MotionReveal>
@@ -114,6 +183,45 @@ export default function ChineseOemPage() {
               </MotionReveal>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className="bg-[#faf6ef] py-16 sm:py-24">
+        <div className="site-container">
+          <MotionReveal className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#786b5e]">
+              OEM/ODM 图片位
+            </p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-[#211c18] sm:text-4xl">
+              后续可替换为真实定制服务照片
+            </h2>
+            <p className="mt-5 text-base leading-7 text-[#6f655c]">
+              这些位置先作为图片预留位，后续建议替换为工厂真实打样、面料、Logo、包装和样衣开发照片。
+            </p>
+          </MotionReveal>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {photoModules.map((module, index) => (
+              <MotionReveal key={module.title} delay={index * 0.04}>
+                <article
+                  className="relative min-h-72 overflow-hidden border border-[#d8ccbe] bg-[#fffaf3] p-5 shadow-[0_12px_30px_rgba(54,43,34,0.05)]"
+                  role="img"
+                  aria-label={`${module.title}图片占位`}
+                >
+                  <div className="absolute inset-4 border border-[#c4b5a5]" aria-hidden="true" />
+                  <div className="absolute inset-x-5 bottom-5 h-16 bg-[#e3d7c9]" aria-hidden="true" />
+                  <Images className="relative z-10 size-5 text-[#302720]" aria-hidden="true" />
+                  <div className="relative z-10 mt-24">
+                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9a8a79]">
+                      图片位 {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-3 text-lg font-semibold text-[#211c18]">{module.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-[#6c6259]">{module.note}</p>
+                  </div>
+                </article>
+              </MotionReveal>
+            ))}
+          </div>
         </div>
       </section>
     </>
