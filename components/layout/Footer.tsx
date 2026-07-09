@@ -6,18 +6,20 @@ import { activeSocialLinks } from "@/data/socialLinks";
 
 const englishProducts = [
   ["Seamless Underwear", "/products#seamless-underwear"],
-  ["Women's Panties", "/products#womens-panties"],
-  ["Seamless Activewear", "/products#seamless-activewear"],
-  ["Sports Bra", "/products#sports-bra"],
+  ["Women’s Panties", "/products#womens-panties"],
+  ["Sports Bras", "/products#sports-bra"],
   ["Yoga Wear", "/products#yoga-wear"],
+  ["Seamless Activewear Sets", "/products#seamless-activewear"],
+  ["Seamless Knit Tops", "/products#seamless-knit-tops"],
 ];
 
 const chineseProducts = [
-  ["无缝女士内裤", "/zh/products#seamless-underwear"],
+  ["无缝内衣", "/zh/products#seamless-underwear"],
+  ["女士无缝内裤", "/zh/products#womens-panties"],
   ["运动文胸", "/zh/products#sports-bra"],
-  ["无缝瑜伽服", "/zh/products#yoga-wear"],
-  ["无缝运动上衣", "/zh/products#seamless-tops"],
-  ["运动服饰套装", "/zh/products#activewear-sets"],
+  ["瑜伽服", "/zh/products#yoga-wear"],
+  ["无缝运动套装", "/zh/products#seamless-activewear"],
+  ["无缝针织上衣", "/zh/products#seamless-knit-tops"],
 ];
 
 const englishCompany = [
